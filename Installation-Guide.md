@@ -11,7 +11,8 @@ The code is based on python. For running we recommend using a python 3 environme
 If you're a developer it's recommended to install anaconda python 3 which brings many default packages and a jupyter notebook environment. 
 * https://anaconda.org/anaconda/python
 
-CrazyAra uses MXNET as it's Learning Framework.
+CrazyAra uses MXNET as it's Deep Learning Framework.
+
 Please follow the installation instructions on:
 * https://mxnet.apache.org/install/
 If you have an Intel-CPU it's recommended to install the mkl-version MXNET via:
