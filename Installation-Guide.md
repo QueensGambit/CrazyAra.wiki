@@ -62,3 +62,4 @@ If everything is sucessfull you should see the following settings under the `Con
 For starting a new game select `Game -> New` and choose `crazyhouse` as the variant.
 ![start_new_game](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/start_new_game.png)
 
+_If you run into any issue feel free to create a Github-Issue._
