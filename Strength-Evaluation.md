@@ -1,5 +1,6 @@
 Strength Evaluation
 -------------------
+CrazyAra played all common available open-source Crazyhouse chess engines.
 
 Hardware Setup:
 * Memory (RAM): 31,4 GiB
@@ -27,8 +28,6 @@ Hyperparameter Settings for MCTS:
 * dirichlet_epsilon - 0.1
 * threshold_time_for_raw_net_ms - 30,000
 
-All these engines
-
  | Engine Name | Estimated Elo  | Link
  :-------------------------:|:-------------------------:|:-------------------------:
 |Sjeng 11.2 |  2300 | https://github.com/gcp/sjeng, https://sjeng.org/download.html
@@ -39,7 +38,6 @@ All these engines
 
 _The elo estimates are taken from according to this tournament_:
  https://lichess.org/forum/team-crazyhouse-engine-development-and-game-analyses/swiss-crazyhouse-tournament?page=3
-
 
 | WHITE            |    BLACK                 |    WINNER |
 :-------------------------:|:-------------------------:|:-------------------------:
