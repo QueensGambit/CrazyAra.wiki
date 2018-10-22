@@ -7,6 +7,7 @@ First download `CrazyAra_0.2.0.zip` file and extract it:
 
 The code is based on python. For running we recommend using a python 3 environment by either downloading it from:
 * https://www.python.org/
+
 If you're a developer it's recommended to install anaconda python 3 which brings many default packages and a jupyter notebook environment. 
 * https://anaconda.org/anaconda/python
 
