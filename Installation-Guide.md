@@ -1,0 +1,61 @@
+
+Installation Guide
+------------------
+
+The code is based on python. For running we recommend using a python 3 environment by either downloading it from:
+* https://www.python.org/
+If you're a developer it's recommended to install anaconda python 3 which brings many default packages and a jupyter notebook environment. 
+* https://anaconda.org/anaconda/python
+
+CrazyAra uses MXNET as it's Learning Framework.
+Please follow the installation instructions on:
+* https://mxnet.apache.org/install/
+If you have an Intel-CPU it's recommended to install the mkl-version MXNET via:
+`pip install mxnet-mkl`
+If you have also a NVIDIA graphics card please use
+`pip install mxnet-cu92mkl`
+
+The remaining dependency packages are python-chess by niklasf (https://github.com/niklasf/python-chess) which can be installed via:
+`pip install python-chess`
+and numpy `pip install numpy`
+
+
+#### Verifying a working environment
+![terminal_uci](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/crazyara_uci_interface.png)
+
+
+Next you can type: ``isready`` and should see the following output:
+```
+isready
+self.symbol_path: ./model/symbol/model-1.25948-0.589-symbol.json
+self.params_path: ./model/params/model-1.25948-0.589-0246.params
+readyok
+```
+To start a prediction type
+`position startpos`
+and then `go`
+After some time you should get an output like this:
+```
+info nps 29 time 8782
+info score cp 110 depth 9 nodes 257 time 8782 pv e2e4 e7e6 d2d4 d7d5 e4e5 g8e7 g1f3
+bestmove e2e4
+```
+
+If you want to play against CrazyAra or let it play against other engines you can install Cute-Chess (https://cutechess.com/, https://github.com/cutechess/cutechess)
+which is a graphical chess interface.
+
+### Adding CrazyAra as an engine in CuteChess
+
+After installing CuteChess go to `Tools - > Settings`
+As the command you selected you python executable file.
+For the working directory select the downloaded release directory.
+
+![add_engine](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/cutechess_add_engine.png)
+
+If everything is sucessfull you should see the following settings under the `Configure Engine Tabe->Advanced`
+
+![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_settings.png)
+
+For starting a new game select `Game -> New` and choose `crazyhouse` as the variant.
+![start_new_game](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/start_new_game.png)
+
