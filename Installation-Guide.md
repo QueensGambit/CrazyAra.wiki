@@ -2,6 +2,9 @@
 Installation Guide
 ------------------
 
+First download `CrazyAra_0.2.0.zip` file and extract it:
+* https://github.com/QueensGambit/CrazyAra/releases
+
 The code is based on python. For running we recommend using a python 3 environment by either downloading it from:
 * https://www.python.org/
 If you're a developer it's recommended to install anaconda python 3 which brings many default packages and a jupyter notebook environment. 
