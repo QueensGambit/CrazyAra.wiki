@@ -1,8 +1,3 @@
-
-Strength Evaluation
--------------------
-
-
 Hardware Setup:
 * Memory (RAM): 31,4 GiB
 * Processor - AMD® Ryzen 7 1700 eight-core processor × 16 
