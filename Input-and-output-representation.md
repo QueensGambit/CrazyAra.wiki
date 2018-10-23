@@ -1,7 +1,7 @@
 Input representation
 ---------------------
 
-The overall input representaiton can be seen as a hybrid between chess and shogi compared to to the Alpha-Zero paper the main difference for both CrazyAra 0.1 and CrazyAra 0.2 is the avoidance of a history of past board representations.
+The overall input representation can be seen as a hybrid between chess and shogi compared to to the Alpha-Zero paper the main difference for both CrazyAra 0.1 and CrazyAra 0.2 is the avoidance of a history of past board representations.
 
 This has several motivations:
 * Crazyhouse, as well as chess is a full information game. In theory the history isn't needed to find the best possible move.
