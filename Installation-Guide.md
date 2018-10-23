@@ -20,10 +20,32 @@ If you have an Intel-CPU it's recommended to install the mkl-version MXNET via:
 If you have also a NVIDIA graphics card please use
 `pip install mxnet-cu92mkl`
 
+It's recommended to install the most recent mxnet verison on your system.
+You can check which is the most recent version on:
+https://pypi.org/project/mxnet/
+
+#### Verifying a working MXNET-Installation
+
+After installing `mxnet`. You can check if it works correctly using the following commands on your `terminal/cmd.exe`
+
+```
+python
+from mxnet import nd
+nd.array(((1,2,3),(5,6,7)))
+```
+this should result in an output like this
+```
+[[ 1.  2.  3.]
+ [ 5.  6.  7.]]
+<NDArray 2x3 @cpu(0)>
+```
+* Trouble-Shooting:
+If this doesn't work you might to install `cython` as well by typing:
+`pip install cython`
+
 The remaining dependency packages are python-chess by niklasf (https://github.com/niklasf/python-chess) which can be installed via:
 `pip install python-chess`
 and numpy `pip install numpy`
-
 
 #### Verifying a working environment
 ![terminal_uci](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/crazyara_uci_interface.png)
