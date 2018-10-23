@@ -33,7 +33,7 @@ Hyperparameter Settings for MCTS:
 |Sjeng 11.2 |  2300 | https://github.com/gcp/sjeng, https://sjeng.org/download.html
 | Crazywa 0.1.1 | 2349.11 | http://computer-chess.org/doku.php?id=computer_chess:wiki:lists:variants_engine_list
 | SjaakII 1.4.1 | 2353.87 | sudo apt-get install sjaakii, http://www.chess2u.com/t5010-sjaak
-| Sunsetter 8 | 2703.39 | https://sourceforge.net/projects/sunsetter/files/latest/download
+| Sunsetter 8 | 2603.39 | https://sourceforge.net/projects/sunsetter/files/latest/download
 | Stockfish 2018-10-13 | 3946.06 | https://github.com/ddugovic/Stockfish |
 
 _The elo estimates are taken from according to this tournament_:
