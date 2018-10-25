@@ -90,6 +90,7 @@ If the evaluation for one move takes too long on your hardware you can decrease 
 `nb_playouts_empty_pockets` and `nb_playouts_filled_pockets`.
 
 For a more detailed description about the eninge settings please visit:
+
 https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings
 
 For starting a new game select `Game -> New` and choose `crazyhouse` as the variant.
