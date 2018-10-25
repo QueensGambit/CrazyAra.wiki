@@ -79,9 +79,16 @@ For the working directory select the downloaded release directory.
 
 ![add_engine](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/cutechess_add_engine.png)
 
-If everything is sucessfull you should see the following settings under the `Configure Engine Tabe->Advanced`
+If everything is successful you should see the following settings under the `Configure Engine Tab->Advanced`
 
 ![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_settings.png)
+
+If the evaluation for one move takes too long on your hardware you can decrease the value for:
+
+`nb_playouts_empty_pockets` and `nb_playouts_filled_pockets`.
+
+For a more detailed description about the eninge settings please visit:
+https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings
 
 For starting a new game select `Game -> New` and choose `crazyhouse` as the variant.
 ![start_new_game](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/start_new_game.png)
