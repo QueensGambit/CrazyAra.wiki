@@ -1,4 +1,4 @@
-Engine-Settings
+Engine settings
 ---------------
 The Monte-Carlo-Tree-Search runs playouts also called simulations in the search tree and updates the node statistics.
 final move is chosen according to the visit count of each direct child node.
