@@ -16,9 +16,9 @@ For more details and the mathematical equations please take a look at src/domain
 |:--------|:-------|
 | threads | Number of threads to evaluate the nodes in parallel
 | playouts_empty_pockets | Number of playouts/simulations which will be done if the Crazyhouse-Pockets of both players are empty.
-| playouts_filled_pockets | Number of playouts/simulations which will be done if at least one player has a piece in its pocket. |
+| playouts_filled_pockets | Number of playouts/simulations which will be done if at least one player has a piece in its pocket. The number of legal-moves is higher when drop moves are available.|
 | nb_playouts_update | Number of playouts to process for updating the statistics like `current_search_depth`, `current_search_time_s`. |
-| cpuct | CPUCT-value which weights the balance between the policy/action and value term a piece in his Crazyhouse-Pocket. The number of legal-moves is higher when drop moves are available.|
+| cpuct | CPUCT-value which weights the balance between the policy/action and value term. The playstyle depends strongly on this value. |
 | dirichlet_epsilon | Weigh value for the dirichlet noise. If 0. -> no noise. If 1. -> complete noise. The dirichlet noise ensures that unlikely nodes can be explored |
 | dirichlet_alpha | Alpha parameter of the dirichlet noise which is applied to the prior policy for the current root node: https://en.wikipedia.org/wiki/Dirichlet_process |
 | max_search_time_s | Maximum number of seconds for which the network will evaluate the given position.|
