@@ -79,7 +79,9 @@ For the working directory select the downloaded release directory.
 
 ![add_engine](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/cutechess_add_engine.png)
 
-If everything is successful you should see the following settings under the `Configure Engine Tab->Advanced`
+If everything is successful you should see the following settings under
+
+`Configure Engine Tab->Advanced`
 
 ![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_settings.png)
 
