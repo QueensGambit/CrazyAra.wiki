@@ -47,7 +47,7 @@ For this several constants are introduced `MAX_NB_PRISONERS`, `MAX_NB_MOVES`, `M
 This was essential when training with Stochastic Gradient Descent.
 The Adam optimizer could handle un-normalized input features better, but converged overall to a worse local minimum compared to SGD Nesetrov Momentum on normalized features.
 
-A demonstrative visualization of this input representation, can be found here [visualization demo](https://github.com/QueensGambit/CrazyAra/wiki/Network-visualization).
+A demonstrative visualization of this input representation, can be found [here](https://github.com/QueensGambit/CrazyAra/wiki/Network-visualization).
 
 Output representation
 ---------------------
