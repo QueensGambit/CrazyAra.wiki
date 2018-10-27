@@ -1,4 +1,4 @@
-## Visualization
+## Network visualization
 
 In order to understand what the network has learned one common technique is to visualize the parameters of the network and to show the activation maps of a forward propagation of a single data sample.
 
