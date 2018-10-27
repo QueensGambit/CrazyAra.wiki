@@ -10,7 +10,7 @@ The learning rate was determined using a lr-range test.
 
 |             |                                       |
 :-------------------------:|:-------------------------:
-![lr-schedule](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/CrazyAra_v02/training/lr_schedule.png)  |  ![lr-schedule](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/CrazyAra_v02/training/momentum_schedule.png)
+![lr-schedule](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/CrazyAra_v02/training/lr_schedule.png)  |  ![momentum-schedule](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/CrazyAra_v02/training/momentum_schedule.png)
 
 ### Referenes
 * Smith and Topin - 2017 - **Super-Convergence Very Fast Training of Neural Networks Using  Large Learning Rates** - https://arxiv.org/pdf/1708.07120.pdf_
