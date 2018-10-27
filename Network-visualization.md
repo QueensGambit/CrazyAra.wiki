@@ -1,6 +1,6 @@
 ## Network visualization
 
-In order to understand what the network has learned one common technique is to visualize the parameters of the network and to show the activation maps of a forward propagation of a single data sample.
+In order to understand what the neural network has learned one common technique is to visualize the parameters of the network and to show the activation maps of a forward propagation of a single data sample.
 
 In this case we use an example board position which is the first game in the test dataset.
 
