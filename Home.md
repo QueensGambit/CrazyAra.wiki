@@ -12,8 +12,6 @@ The following wiki-pages give you a brief overview of the input, output-represen
 
 ### What is Crazyhouse?
 
-<img style="float: right;" src="etc/media/wiki/Chess_Variants/Crazyhouse_Board.png">
-
 > _Crazyhouse is a chess variant which is similar to normal chess. It incorporates all of the classical
 chess rules such as castling, En Passant and draw by 3 fold repetition. The main addition is the
 ability to reintroduce pieces that can be captured from the opponent. The captured piece switches
