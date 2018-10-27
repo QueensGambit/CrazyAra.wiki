@@ -48,7 +48,7 @@ One can notice a lot more details and visually sharper activation maps in the ri
 
 Activation maps after first conv-layer | Activation maps after residual tower
 :-------------------------:|:-------------------------:
-<img src="https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Visualization/first_act_maps.png" width="1024"> | <img src="https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Visualization/res_tower_act_maps.png" width="1100">
+<img src="https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Visualization/first_act_maps.png" width="1024"> | <img src="https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Visualization/res_tower_act_maps.png" width="1024">
 
 ### Network predictions
 
