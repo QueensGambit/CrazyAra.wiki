@@ -41,6 +41,7 @@ The total number of planes is calculated as follows:
 
     
 * All Input planes are scaled to the linear range of [0.,1].
+For a demonstrative visualization of this input representation, visit the [visualization demo](https://github.com/QueensGambit/CrazyAra/wiki/Network-visualization).
 
 For this several constants are introduced `MAX_NB_PRISONERS`, `MAX_NB_MOVES`, `MAX_NB_NO_PROGRESS`. See `crazyhouse/constants.py` for more details.
 
