@@ -55,7 +55,7 @@ Activation maps after first conv-layer | Activation maps after residual tower
 Now we take a look at the actual network move predictions.
 To avoid overplotting only the first ten candidate moves are shown.
 The move that the human played was `e3h6` which is also the top recommendation according to the network policy distribution.
-The predicted value of the board state is `0.78` which can be interpreted as a `0.78/2.=89%` chance to win the game from here on. White in fact won this game.
+The predicted value of the board state is `0.78` which can be interpreted as a `(0.78+1)/2.=89%` chance to win the game from here on. White in fact won this game.
 
 | First 10 proposed candidate moves | Sorted policy distribution |
 :-------------------------:|:-------------------------:
