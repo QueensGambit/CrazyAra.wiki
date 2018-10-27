@@ -29,7 +29,7 @@ Crazyhouse is similar to Bughouse chess, but played by two players instead of fo
 
 
 ### Crazyhouse from an engine programming perspective
-> _"Programming Crazyhouse chess is an interesting challenge. The figure below shows that the huge average number of possible moves per position in crazyhouse (because you can drop all your pieces in hand on almost all squares) results in much less depth reached compared to normal chess. Because of this crazyhouse programmers face some problems today fast hardware has solved for normal chess."_.
+> _"Programming Crazyhouse chess is an interesting challenge. The figure below shows that the huge average number of possible moves per position in crazyhouse (because you can drop all your pieces in hand on almost all squares) results in much less depth reached compared to normal chess. Because of this crazyhouse programmers face some problems today fast hardware has solved for normal chess."_
 >
 > -- <cite>Ben Dean-Kawamura, Georg v. Zimmermann</cite>
 
