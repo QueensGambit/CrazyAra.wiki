@@ -1,6 +1,6 @@
 ## Welcome to the CrazyAra wiki!
 
-### Home
+## Home
 
 There were several changes compared to CrazyAra 0.1 the version which went live September 7, 20:00 hrs to September 9, 14:30 hrs.
 
