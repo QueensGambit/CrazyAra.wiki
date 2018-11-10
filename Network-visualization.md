@@ -83,7 +83,7 @@ In the game of Shogi and Crazyhouse there are a more ambiguities for a single sq
 First you have to encode the starting- and the target square. Besides that one must declare all possible dropping moves for the same square for all possible pieces. Additionally there the option for promoting a pawn to different piece types which is also mapped to the same square.
 The next two figures show the policy overly of a trained model with only two final policy maps.
 The highlight for most squares appears to be reasonable.
-However one thing that appears to be strange is that the squares `a5 a6, a7` are highlight the second policy map despite the fact no one of the first ten candidate move has an obvious connection to it.
+However one thing that appears to be strange is that the squares `a5 a6, a7` are highlighted in the second policy map despite the fact no one of the first ten candidate move has an obvious connection to it.
 We argue that this is the result of creating a too harsh bottle-neck. The network seems to have learned to encode meta-informations such as the type of piece to drop or to promote with move square which are rarely seen in the train dataset.
 This explains why the training process became a lot more stable when adding new convolutional channels for the policy distribution.
 
