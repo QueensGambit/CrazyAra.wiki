@@ -60,7 +60,8 @@ readyok
 ```
 To start a prediction type
 `position startpos`
-and then `go`
+and then `go`.
+
 After some time you should get an output like this:
 ```
 info nps 29 time 8782
