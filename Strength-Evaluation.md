@@ -1,5 +1,5 @@
-Strength Evaluation
--------------------
+Strength Evaluation v0.2.0
+--------------------------
 CrazyAra played all common available open-source Crazyhouse chess engines.
 
 Hardware Setup:
