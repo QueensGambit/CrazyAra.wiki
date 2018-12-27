@@ -2,11 +2,11 @@
   * [Installation](https://github.com/QueensGambit/CrazyAra/wiki/Installation-Guide)
   * [Engine Settings](https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings)
   * **Neural Network**
-    * [Input Representation](https://github.com/QueensGambit/CrazyAra/wiki/Input-Representation)
-    * [Output representation](https://github.com/QueensGambit/CrazyAra/wiki/Output-Representation)
-    * [Model Architecture](https://github.com/QueensGambit/CrazyAra/wiki/Model-architecture)
-    * [Network Visualization](https://github.com/QueensGambit/CrazyAra/wiki/Network-visualization)
-    * [Supervised Training](https://github.com/QueensGambit/CrazyAra/wiki/Supervised-training)
-  * **Strength Evaluation**
+    * [Input representation](https://github.com/QueensGambit/CrazyAra/wiki/Input-representation)
+    * [Output representation](https://github.com/QueensGambit/CrazyAra/wiki/Output-representation)
+    * [Model architecture](https://github.com/QueensGambit/CrazyAra/wiki/Model-architecture)
+    * [Network visualization](https://github.com/QueensGambit/CrazyAra/wiki/Network-visualization)
+    * [Supervised training](https://github.com/QueensGambit/CrazyAra/wiki/Supervised-training)
+  * **Strength evaluation**
     * [v0.2.0](https://github.com/QueensGambit/CrazyAra/wiki/v0.2.0)
     * [v0.3.1](https://github.com/QueensGambit/CrazyAra/wiki/v0.3.1)
