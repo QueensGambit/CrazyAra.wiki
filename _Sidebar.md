@@ -1,4 +1,5 @@
   * [Home](https://github.com/QueensGambit/CrazyAra/wiki)
+  * [FAQ](https://github.com/QueensGambit/CrazyAra/wiki/FAQ)
   * [Installation](https://github.com/QueensGambit/CrazyAra/wiki/Installation-Guide)
   * [Engine Settings](https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings)
   * **Neural Network**
