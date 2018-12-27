@@ -1,4 +1,4 @@
-Input representation
+Input Representation
 ---------------------
 
 The overall input representation can be seen as a hybrid between chess and shogi compared to to the Alpha-Zero paper the main difference for both CrazyAra 0.1 and CrazyAra 0.2 is the avoidance of a history of past board representations.
