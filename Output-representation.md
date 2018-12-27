@@ -1,4 +1,4 @@
-Output Representation
+Output representation
 ---------------------
 
 CrazyAra 0.1 used a simliar policy encoding as AlphaZero:
