@@ -8,9 +8,11 @@ _No, self played games have been used for training yet. The reason for this is b
 _The neural network loss function is defined by two objectives. First it tries to predict the same move the human played in the position also called policy. The number of all possible moves is described as a one hot encoded vector in which each entry relates to a certain move in uci-notation. (see `LABELS` in [constants.py](https://github.com/QueensGambit/CrazyAra/blob/master/DeepCrazyhouse/src/domain/crazyhouse/constants.py)).
 The policy loss is defined as a [Categorical Cross Entropy Loss](https://rdipietro.github.io/friendly-intro-to-cross-entropy-loss/).
 Second the network tries to predict the right outcome of the game which is represented by a single scalar value between -1 and +1._
-* -1 loss from the current players perspective
-* 0 draw
-* +1 loss from the current players perspective
+* -1: loss from the current players perspective
+* 0: draw
+* +1: loss from the current players perspective
+
+_This loss term is expressed by a [Mean Square Error (MSE)](https://heartbeat.fritz.ai/5-regression-loss-functions-all-machine-learners-should-know-4fb140e9d4b0?gi=6f6e93439d63) often also called L2-loss._
 
 _Of course there are many contradicting samples in the training data especially in the opening.
 Often people played different moves from the same position and sometimes a game was won and sometimes lost.
@@ -40,11 +42,11 @@ The neural network prior policy distribution defines how much each child node wi
 From a general perspective the exploration is defined by the prior policy distribution of the moves as well as the value for the future board states, also called q-values. The trade-off between the two is defined by the `CPUCT` variable. MCTS tries to calculate the lines which are best for both players. The lines are not expanded until a local thread reaches either a leaf node (win, loss, draw) or the end of the current explored line. Then this position will be evaluated by the neural network and a new node will be added to the search tree. The value classification of this board position is back-propagated through the tree and the statistics of all visited nodes will be updated.  At the end the posterior policy distribution is created based on the number of visits of each child node divided by the total number of visits of all child nodes. In simple words, after exploration the child node gets chosen which had the most visits during search._
 
 _You can find a description of the search here:_
-[README.m](https://github.com/QueensGambit/CrazyAra/blob/master/DeepCrazyhouse/src/domain/agent/README.md)
+_[README.m](https://github.com/QueensGambit/CrazyAra/blob/master/DeepCrazyhouse/src/domain/agent/README.md)_
 
 _For a more detailed description please refer to the official DeepMind papers:_
 
-[Mastering the game of Go with deep neural networks and tree search ](https://ai.google/research/pubs/pub44806)
+_[Mastering the game of Go with deep neural networks and tree search ](https://ai.google/research/pubs/pub44806)_
 
 _For CrazyAra there has been some changes in the MCTS algorithm which include the usage of the Q-values for final move selection, time management, transposition table as well as search tree pruning.
 Future version will likely introduce further improvements to the MCTS algorithm._
