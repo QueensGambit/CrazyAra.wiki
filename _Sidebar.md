@@ -8,5 +8,5 @@
     * [Network Visualization](https://github.com/QueensGambit/CrazyAra/wiki/Network-visualization)
     * [Supervised Training](https://github.com/QueensGambit/CrazyAra/wiki/Supervised-training)
   * **Strength Evaluation**
-    * [v0.2.0](https://github.com/QueensGambit/CrazyAra/wiki/Strength-Evaluation)
-    * [v0.3.1](https://github.com/QueensGambit/CrazyAra/wiki/Strength-Evaluation)
+    * [v0.2.0](https://github.com/QueensGambit/CrazyAra/wiki/v0.2.0)
+    * [v0.3.1](https://github.com/QueensGambit/CrazyAra/wiki/v0.3.1)
