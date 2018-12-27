@@ -1,5 +1,5 @@
 
-Model Architecture
+Model architecture
 ------------------
 
 In CrazyAra v0.2.0 a newly designed architecture was used which is called **RISE** for short.
