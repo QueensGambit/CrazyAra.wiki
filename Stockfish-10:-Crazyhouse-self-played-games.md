@@ -1,5 +1,15 @@
-Stockfish Self Play
--------------------
+Stockfish 10: Crazyhouse self played games
+------------------------------------------
+### Goal
+The goal is to create a dataset from stockfish 10 playing against itself with at least **250k crazyhouse games** and at maximum **1 million crazyhouse game**.
+The starting positions are based on one thousand unique opening positions in the [lichess.org opening explorer](https://lichess.org/analysis/crazyhouse).
+
+For each game position stockfish will use **1 million +/- 10k** nodes with a hash size of **512mb**.
+
+### Motivation
+* Having an engine based perspective on human based opening helps developing crazyhouse opening theory.
+* It can help to discover stockfish's weaknesses which can later be fixed.
+* It can be used to train a neural network which tries to mimic 1 million nodes Stockfish play using only 1 node.
 
 ### Components:
 
@@ -9,7 +19,8 @@ For running stockfish in self play mode.
  Download Cute Chess 1.0.0.
 * https://github.com/cutechess/cutechess/releases
 * Windows systems: Download `cutechess_setup.exe` and run the installation wizard.
-* Linux (Ubuntu[Debian]): Download `cutechess_20170720.1.0.0.1.0.0-1_amd64.deb` and install it with 
+* Linux (Ubuntu[Debian]): Download `cutechess_20170720.1.0.0.1.0.0-1_amd64.deb` and install it with
+
 `sudo apt-get install cutechess_20170720.1.0.0.1.0.0-1_amd64.deb`
 
 #### 2. Multi-variant stockfish 10:
@@ -30,7 +41,15 @@ Download [sf_cz_game_generator.py](https://github.com/QueensGambit/CrazyAra/blob
 
 Make sure you have [python](https://www.python.org/) installed on your system.
 
-Start the script with `python sf_cz_game_generator.py --sf_path SF_PATH --opening_book_path OPENING_BOOK_PATH`
+Start the script with `python sf_cz_game_generator.py --sf_path SF_PATH --opening_book_path OPENING_BOOK_PATH` and set the paths accordingly.
+
+The games will be exported to a file `sf_vs_sf_USERNAME.pgn` in your local directory.
+
+You can change the name of the file via `--pgnout_path PGNOUT_PATH`.
+
+You can stop the generation any time and continue with the same command as above. New games will be appended to the pgn-file. 
+
+_Speed: Using a `Intel® Core™ i5-8250U CPU @ 1.60GHz × 8` every minute 4 new games are generated._
 
 `$ python sf_cz_game_generator.py -h`
 ```sh
@@ -74,6 +93,7 @@ optional arguments:
 ```
 
 ### Upload:
-Upload the games to [google drive](https://drive.google.com/drive/folders/1Ao_e5yDu4k2vyCOOy1uK6_79ti80O9e9).
-The pgn-files will be concatenated to one big dataset on January 5th, 20:00 (UTC).
+Upload the games to the full dataset by uploading the pgn-file to [google drive](https://drive.google.com/drive/folders/1Ao_e5yDu4k2vyCOOy1uK6_79ti80O9e9).
 
+The pgn-files will be concatenated to one big dataset on:
+[Saturday, 5 January 2019, 20:00:00 (UTC time)](https://www.timeanddate.com/countdown/generic?iso=20190105T20&p0=%3A&font=cursive).
