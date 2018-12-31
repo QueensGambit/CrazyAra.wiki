@@ -1,4 +1,4 @@
-Stockfish 10 - crazyhouse self play
+## Stockfish 10 - Crazyhouse Self Play
 
 ### Goal
 The goal is to create a dataset from stockfish 10 playing against itself with at least **250k crazyhouse games** and at maximum **1 million crazyhouse game**.
