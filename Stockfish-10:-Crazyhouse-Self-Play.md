@@ -37,7 +37,7 @@ Consequently the opening book does correspond to the most popular human crazyhou
 The file ` 1k_cz_lichess_startpos.pgn` features 1,000 unique opening positions where each opening has `5.84 +/- 2.77` plys. One ply is a half-move in chess notation.
 
 #### 4. Game Generator Script
-Download [sf_cz_game_generator.py](https://raw.githubusercontent.com/QueensGambit/CrazyAra/blob/master/etc/sf_self_play/sf_cz_game_generator.py).
+Download [sf_cz_game_generator.py](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/sf_self_play/sf_cz_game_generator.py).
 
 Make sure you have [python](https://www.python.org/) installed on your system.
 
