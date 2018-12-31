@@ -30,14 +30,14 @@ Download the latest release `variant_sf_10`
 * Linux (Ubuntu[Debian]): Download the binary `stockfish-x86_64-modern`
 
 #### 3. Opening Suite
-Download [1k_cz_lichess_startpos.pgn](https://github.com/QueensGambit/CrazyAra/blob/master/etc/sf_self_play/1k_cz_lichess_startpos.pgn).
+Download [1k_cz_lichess_startpos.pgn](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/sf_self_play/1k_cz_lichess_startpos.pgn).
 
 This opening book is based on the neural network weights which was trained on the [lichess.org database](https://database.lichess.org/).
 Consequently the opening book does correspond to the most popular human crazyhouse openings.
 The file ` 1k_cz_lichess_startpos.pgn` features 1,000 unique opening positions where each opening has `5.84 +/- 2.77` plys. One ply is a half-move in chess notation.
 
 #### 4. Game Generator Script
-Download [sf_cz_game_generator.py](https://github.com/QueensGambit/CrazyAra/blob/master/etc/sf_self_play/sf_cz_game_generator.py).
+Download [sf_cz_game_generator.py](https://raw.githubusercontent.com/QueensGambit/CrazyAra/blob/master/etc/sf_self_play/sf_cz_game_generator.py).
 
 Make sure you have [python](https://www.python.org/) installed on your system.
 
