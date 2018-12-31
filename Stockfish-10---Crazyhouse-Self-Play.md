@@ -64,17 +64,17 @@ Sf self play game generator v1.0
 optional arguments:
   -h, --help            show this help message and exit
   --cutechess_cli_path CUTECHESS_CLI_PATH
-                        cutechess executable path (default: cutechess-cli
+                        cutechess executable path (default: cutechess-cli)
   --sf_path SF_PATH     cutechess executable path (default: /home/queensgambit
                         /Programs/crazyhouse_engines/stockfish/stockfish-x86_6
-                        4-modern
+                        4-modern)
   --opening_book_path OPENING_BOOK_PATH
                         opening book path (default: 1k_cz_lichess_startpos.pgn
   --pgnout_path PGNOUT_PATH
                         filepath where the games will be stored (default:
-                        sf_vs_sf_queensgambit.pgn
+                        sf_vs_sf_queensgambit.pgn)
   --threads THREADS     number of threads for generating games (default: 7
-                        number of cores-1 detected by python,
+                        number of cores-1 detected by python)
   --hash HASH           hash size in mb (default: 512)
   --variant VARIANT     define the chess variant (default:
                         crazyhouse)'3check': Three-check Chess '5check': Five-
