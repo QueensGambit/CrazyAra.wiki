@@ -1,5 +1,5 @@
-Stockfish 10: Crazyhouse self played games
-------------------------------------------
+Stockfish 10 - crazyhouse self play
+
 ### Goal
 The goal is to create a dataset from stockfish 10 playing against itself with at least **250k crazyhouse games** and at maximum **1 million crazyhouse game**.
 The starting positions are based on one thousand unique opening positions in the [lichess.org opening explorer](https://lichess.org/analysis/crazyhouse).
