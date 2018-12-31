@@ -41,7 +41,11 @@ Download [sf_cz_game_generator.py](https://raw.githubusercontent.com/QueensGambi
 
 Make sure you have [python](https://www.python.org/) installed on your system.
 
-Start the script on your command line with `python sf_cz_game_generator.py --sf_path SF_PATH --opening_book_path OPENING_BOOK_PATH` and set the paths accordingly.
+Start the script on your command line with
+
+`python sf_cz_game_generator.py --sf_path SF_PATH --opening_book_path OPENING_BOOK_PATH`
+
+and set the paths accordingly.
 
 The games will be exported to a file `sf_vs_sf_USERNAME.pgn` in your local directory.
 
