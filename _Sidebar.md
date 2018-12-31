@@ -11,3 +11,4 @@
     * [v0.2.0](https://github.com/QueensGambit/CrazyAra/wiki/v0.2.0)
     * [v0.3.1](https://github.com/QueensGambit/CrazyAra/wiki/v0.3.1)
   * [FAQ](https://github.com/QueensGambit/CrazyAra/wiki/FAQ)
+* [Stockfish 10 - Crazyhouse Self Play](https://github.com/QueensGambit/CrazyAra/wiki/Stockfish-10:-Crazyhouse-Self-Play)
