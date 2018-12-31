@@ -96,4 +96,5 @@ optional arguments:
 Upload the games to the full dataset by uploading the pgn-file to [google drive](https://drive.google.com/drive/folders/1Ao_e5yDu4k2vyCOOy1uK6_79ti80O9e9).
 
 The pgn-files will be concatenated to one big dataset on:
+
 [Saturday, 5 January 2019, 20:00:00 (UTC time)](https://www.timeanddate.com/countdown/generic?iso=20190105T20&p0=%3A&font=cursive).
