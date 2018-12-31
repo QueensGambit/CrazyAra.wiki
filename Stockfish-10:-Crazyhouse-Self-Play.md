@@ -4,7 +4,7 @@
 The goal is to create a dataset from stockfish 10 playing against itself with at least **250k crazyhouse games** and at maximum **1 million crazyhouse game**.
 The starting positions are based on one thousand unique opening positions in the [lichess.org opening explorer](https://lichess.org/analysis/crazyhouse).
 
-For each game position stockfish will use **1 million +/- 10k** nodes with a hash size of **512mb**.
+For each game position stockfish will use **1 million +/- 100k** nodes with a hash size of **512mb**.
 
 ### Motivation
 * Having an engine based perspective on human based opening helps developing crazyhouse opening theory.
