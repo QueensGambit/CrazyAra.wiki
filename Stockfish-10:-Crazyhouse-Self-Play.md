@@ -114,7 +114,7 @@ Go to `Tools->Settings->Engines->+->`
 
 `Tab: Basic`
 
-`Name: stockfish-x86_64-modern` `Command: ./stockfish-x86_64-modern` `/home/queensgambit/Programs/crazyhouse_engines/stockfish`
+`Name: stockfish-x86_64-modern` `Command: ./stockfish-x86_64-modern` `Working Directory: /home/queensgambit/Programs/crazyhouse_engines/stockfish`
 
 Now give proper settings in `Tab: Advanced`:
 * `Threads=7` (depending on your system)
