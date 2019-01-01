@@ -102,3 +102,23 @@ Upload the games to the full dataset by uploading the pgn-file to [google drive]
 The pgn-files will be concatenated to one big dataset on:
 
 [Saturday, 5 January 2019, 20:00:00 (UTC time)](https://www.timeanddate.com/countdown/generic?iso=20190105T20&p0=%3A&font=cursive).
+
+## Appendix:
+
+### NPS check
+You can check if the game generation is working properly by creating a 1 min crazyhouse using `cutechess-gui`.
+
+After launching `cutechess-gui` add stockfish to the engine list:
+
+Go to `Tools->Settings->Engines->+->`
+
+`Tab: Basic`
+
+`Name: stockfish-x86_64-modern` `Command: ./stockfish-x86_64-modern` `/home/queensgambit/Programs/crazyhouse_engines/stockfish`
+
+Now give proper settings in `Tab: Advanced`:
+* `Threads=7` (depending on your system)
+* `Hash=512`
+
+Start a new game `Game->New->` and select `CPU: stockfish-x86_64-modern`, `Variant: crazyhouse`, `Time Control: 40 moves in 1min`.
+During the game you should see `NPS` statistics as well as the reached `depth`.
