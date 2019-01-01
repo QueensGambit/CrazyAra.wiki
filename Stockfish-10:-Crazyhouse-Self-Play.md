@@ -45,7 +45,7 @@ Start the script on your command line with
 
 `python sf_cz_game_generator.py --sf_path SF_PATH --opening_book_path OPENING_BOOK_PATH`
 
-and set the paths accordingly.
+and set the paths accordingly. If you put [1k_cz_lichess_startpos.pgn](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/sf_self_play/1k_cz_lichess_startpos.pgn) in the same directory as [sf_cz_game_generator.py](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/sf_self_play/sf_cz_game_generator.py) then you don't have to set `OPENING_BOOK_PATH`.
 
 The games will be exported to a file `sf_vs_sf_USERNAME.pgn` in your local directory.
 
