@@ -10,6 +10,7 @@ The code is based on python. For running we recommend using a python 3 environme
 
 If you're a developer it's recommended to install anaconda python 3 which brings many default packages and a jupyter notebook environment. 
 * https://anaconda.org/anaconda/python
+
 or miniconda which is a more compact version of anaconda:
 * https://conda.io/miniconda.html
 
