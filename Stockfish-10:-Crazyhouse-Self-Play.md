@@ -23,6 +23,8 @@ For running stockfish in self play mode.
 
 `sudo apt-get install cutechess_20170720.1.0.0.1.0.0-1_amd64.deb`
 
+_The `cutechess-cli` should be added to the environment path variable by default after installing cutechess. This way you can run `cutechess-cli` from any location. If you built `cutechess-cli` manually it should be located at `cutechess/projects/cli/cutechess-cli`._
+
 #### 2. Multi-variant stockfish 10:
 Download the latest release `variant_sf_10`
 * https://github.com/ddugovic/Stockfish/releases
