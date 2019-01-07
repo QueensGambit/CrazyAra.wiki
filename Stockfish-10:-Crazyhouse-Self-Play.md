@@ -55,7 +55,7 @@ The games will be exported to a file `sf_vs_sf_USERNAME.pgn` in your local direc
 
 You can change the name of the file via `--pgnout_path PGNOUT_PATH`.
 
-You can stop the generation any time and continue with the same command as above. New games will be appended to the pgn-file. 
+You can stop the generation any time using `ctrl+c`/`command+c`/`closing terminal` and continue with the same command as above. New games will be appended to the pgn-file. 
 
 _Speed: Using a `Intel® Core™ i5-8250U CPU @ 1.60GHz × 8` every minute 4 new games are generated._
 _The generator script will call the `cutechess-cli` excecutable and will define the settings for the matches, so you don't have to start the `cutechess-cli` in parallel._
