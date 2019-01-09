@@ -1,8 +1,6 @@
 Programmer's guide
 ------------------
 
-Thanks for your interest in this repository as a programmer.
-
 ## First steps
 
 * It's recommended to open the source code of this repository with an integrated development environment (IDE).
