@@ -17,7 +17,7 @@ _But you can also use a different IDE such as [spyder](https://www.spyder-ide.or
 
 * You can find more details about the code structure in the following [README.md](https://github.com/QueensGambit/CrazyAra/blob/master/DeepCrazyhouse/src/README.md#L10).
 
-* If you want to create a PR which includes jupyter notebook files, make sure that you don't commit the output of the cells by using the script `ipynb_output_filter.py` of the following repository. T
+* If you want to create a PR which includes jupyter notebook files, make sure that you don't commit the output of the cells by using the script `ipynb_output_filter.py` of the following repository.
   * https://github.com/toobaz/ipynb_output_filter
 
 The repository includes instructions on how to set-up an automatic workflow.
