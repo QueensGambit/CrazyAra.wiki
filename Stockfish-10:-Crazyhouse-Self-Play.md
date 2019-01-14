@@ -15,6 +15,7 @@ The full dataset is available here (licensed under GPLV3):
 * https://drive.google.com/drive/folders/1Ao_e5yDu4k2vyCOOy1uK6_79ti80O9e9
 
 The dataset was split in a train, validation and test set:
+
 ```119571 training samples - 1000 validation samples - 1000 test samples```
 
 Afterwards the pre-trained human based CNN was used for learning from Stockfish. 
