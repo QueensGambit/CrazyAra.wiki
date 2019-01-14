@@ -27,6 +27,8 @@ More metrics can be found in the train log:
 The weights can be downloaded here:
 * https://drive.google.com/drive/folders/1LvwNxKYejpcS7sjPghAFu6OVVgWuTZri
 
+_(You need to put the weight files in CrazyAra_X.X.X/model and remove or move the old weights somewhere else)_
+
 Three quick test matches have been done with Stockfish 10 using 1 Mio NPS and 4 GB hash - CrazyAra achieved 300 NPS:
 
 ## Time control 5min/40 moves:
