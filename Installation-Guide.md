@@ -43,7 +43,7 @@ this should result in an output like this
 <NDArray 2x3 @cpu(0)>
 ```
 * Trouble-Shooting:
-If this doesn't work you might to install `cython` as well by typing:
+If this doesn't work you might need to install `cython` as well by typing:
 `pip install cython`
 
 The remaining dependency packages are python-chess by niklasf (https://github.com/niklasf/python-chess) which can be installed via:
