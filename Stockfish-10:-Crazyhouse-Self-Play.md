@@ -20,7 +20,7 @@ The dataset was split in a train, validation and test set:
 
 Afterwards the pre-trained human based CNN was used for learning from Stockfish. 
 Before training it achieved `46.29%` validation move accuracy.
-After training 11 hours of training using a GTX 1080ti it scored `56.6%`.
+After 11 hours of training using a GTX 1080ti it scored `56.6%`.
 More metrics can be found in the train log:
 * https://github.com/QueensGambit/CrazyAra/tree/master/DeepCrazyhouse/src/experiments/html/sf_self_play/1_cycle_training
 
