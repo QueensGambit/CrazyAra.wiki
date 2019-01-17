@@ -1,6 +1,4 @@
-## Stockfish 10: Crazyhouse Self Play
-
-### Dataset
+## Stockfish 10: Crazyhouse Self Play Dataset
 
 ### UPDATE 14.01.2018: 
 The event for creating the Stockfish Crazyhouse dataset is over:
