@@ -29,9 +29,36 @@ The weights can be downloaded here:
 
 _(You need to put the weight files in CrazyAra_X.X.X/model and remove or move the old weights somewhere else)_
 
+### Strength Evaluation
+
+The opening suite [zh-50_startpos.pgn](https://github.com/QueensGambit/CrazyAra/blob/master/etc/media/wiki/Strength_Evaluation/v0.3.1/zh-50_startpos.pgn) was used for generating the following matches using sequential ordering.
+
+### Time control 5min/40 moves:
+
+```python
+[TimeControl "40/300"]
+Score of CrazyAraFish-Dev vs CrazyAra_0.3.1: 16 - 4 - 0 [0.800]
+Elo difference: 240.82 +/- 274.06
+
+20 of 20 games finished.
+```
+
+#### Raw Networks policy comparison using greedy policy
+_(Note: This takes no value predictions into account only policy)_
+
+```python
+Score of CrazyAraFish-0.3.1-RawNet vs CrazyAra-0.3.1-RawNet: 76 - 22 - 2 [0.770]
+Elo difference: 209.91 +/- 82.47
+
+100 of 100 games finished.
+```
+
+
+## Example Matches vs multi-variant Stockfish 10
+
 Three quick test matches have been done with Stockfish 10 using 1 Mio NPS and 4 GB hash - CrazyAra achieved 300 NPS:
 
-## Time control 5min/40 moves:
+### Time control 5min/40 moves:
 * https://lichess.org/iGCLybsU/white#0
 ```
 [Event "?"]
@@ -86,7 +113,7 @@ Kg8 {-M6/48 4.7s} 57. P@h7+ {+65.48/9 5.5s} Kf8 {-M4/81 4.3s}
 58. R@g8+ {+66.42/11 4.0s} Ke7 {-M2/1 0s} 59. R@e8# {+M1/1 10s, White mates} 1-0
 ```
 
-## Time control: 5min/40 moves:
+### Time control: 5min/40 moves:
 * https://lichess.org/p1fVcJNI/black
 ```
 [Event "?"]
@@ -120,7 +147,7 @@ Ke7 {-16.18/21 5.0s} 24. N@f5+ {+M7/37 7.4s} Bxf5 {-14.77/20 4.3s}
 B@e6 {-48.32/2 13s} 27. Qxe6# {+M1/127 0.013s, White mates} 1-0
 ```
 
-## Time control: 20min/40 moves 
+### Time control: 20min/40 moves 
 _(Note: Due to higher reached depth the evaluation in lichess.org is different)_:
 _This is CrazyAra's first win vs Stockfish (1 Mio NPS, 4 GB Hash) playing the black pieces._
 * https://lichess.org/rOCqtDFy/black
