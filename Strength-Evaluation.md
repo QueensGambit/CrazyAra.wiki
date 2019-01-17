@@ -1,33 +1,4 @@
-## CrazyAraFish - Evaluation
-
-### UPDATE 14.01.2018: 
-The event for creating the Stockfish Crazyhouse dataset is over:
-
-Thanks to `crazyhorse`, `ObiWanBenoni`, `Pichau`, `varvarakh` and `queensgambit` for helping generating:
-
-```
-121571  games total
-White-Black-Draw: 80303-38796-2472
-White-Black-Draw: 66.05% 31.91% 2.03%
-```
-
-The full dataset is available here (licensed under GPLV3):
-* https://drive.google.com/drive/folders/1Ao_e5yDu4k2vyCOOy1uK6_79ti80O9e9
-
-The dataset was split in a train, validation and test set:
-
-```119571 training samples - 1000 validation samples - 1000 test samples```
-
-Afterwards the pre-trained human based CNN was used for learning from Stockfish. 
-Before training it achieved `46.29%` validation move accuracy.
-After 11 hours of training using a GTX 1080ti it scored `56.6%`.
-More metrics can be found in the train log:
-* https://github.com/QueensGambit/CrazyAra/tree/master/DeepCrazyhouse/src/experiments/html/sf_self_play/1_cycle_training
-
-The weights can be downloaded here:
-* https://drive.google.com/drive/folders/1LvwNxKYejpcS7sjPghAFu6OVVgWuTZri
-
-_(You need to put the weight files in CrazyAra_X.X.X/model and remove or move the old weights somewhere else)_
+## CrazyAraFish - Strength Evaluation
 
 ### Strength Evaluation
 
@@ -219,8 +190,8 @@ Elo difference: -inf +/- nan
 ```
 
 ### Example Game 1 / 6
-
-__CrazyAraFish had a +M12, +M16, +M26 but failed to execute them.__
+* https://lichess.org/oT6jR7wd
+_CrazyAraFish had a +M12, +M16, +M26 but failed to execute them._
 
 ```
 [Event "crazyarafish_dev_vs_sf10_20min"]
