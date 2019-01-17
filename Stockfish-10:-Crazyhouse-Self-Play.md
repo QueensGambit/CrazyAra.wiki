@@ -1,7 +1,7 @@
 ## Stockfish 10: Crazyhouse Self Play Dataset
 
 ### UPDATE 14.01.2018: 
-The event for creating the Stockfish Crazyhouse dataset is over:
+The event for creating the Stockfish Crazyhouse dataset is over: [Strength Evaluation](https://github.com/QueensGambit/CrazyAra/wiki/CrazyAraFish---Strength-Evaluation)
 
 Thanks to `crazyhorse`, `ObiWanBenoni`, `Pichau`, `varvarakh` and `queensgambit` for helping generating:
 
