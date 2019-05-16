@@ -5,7 +5,7 @@ Installation Guide
 First download `CrazyAra_0.2.0.zip` file and extract it:
 * https://github.com/QueensGambit/CrazyAra/releases
 
-CrazyCara requires additional parameters for the internal neural network. If you do not want train these parameters yourself, you can use the `model-*.params`-file which is provided along with every release.
+CrazyAra requires additional parameters for the internal neural network. If you do not want train these parameters yourself, you can use the `model-*.params`-file which is provided along with every release.
 
 The code is based on python. For running we recommend using a python 3 environment by either downloading it from:
 * https://www.python.org/
