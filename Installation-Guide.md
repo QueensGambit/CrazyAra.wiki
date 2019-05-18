@@ -2,10 +2,12 @@
 Installation Guide
 ------------------
 
-First download `CrazyAra_0.2.0.zip` file and extract it:
+First download `CrazyAra_X.X.X.zip` file and extract it:
 * https://github.com/QueensGambit/CrazyAra/releases
 
-CrazyAra requires additional parameters for the internal neural network. If you do not want train these parameters yourself, you can use the `model-*.params`-file which is provided along with every release.
+CrazyAra's main component is a neural network which is used to find promising moves and to evaluate a given position. The neural network weights are stored in as a `model-*.params`-file which is downloadable in the release section.
+Put the `model-*.params`-file in the `CrazyAra_X.X.X/model/params/` directory.
+The `CrazyAra_X.X.X/model/symbol/` directory should contain a model `.json` file which has the same name prefix as `.params` and describes the network architecture.
 
 The code is based on python. For running we recommend using a python 3 environment by either downloading it from:
 * https://www.python.org/
@@ -20,10 +22,15 @@ CrazyAra uses MXNET as it's Deep Learning Framework.
 
 Please follow the installation instructions on:
 * https://mxnet.apache.org/install/
+
+You must install a version >= 1.3.1 otherwise you will get an error when loading neural network weights like:
+
+`MXNetError: Cannot find argument 'count_include_pad'`
+
 If you have an Intel-CPU it's recommended to install the mkl-version MXNET via:
-`pip install mxnet-mkl`
+`pip install mxnet-mkl==1.X.X` (where X stands for the version number).
 If you have also a NVIDIA graphics card please use
-`pip install mxnet-cu92mkl`
+`pip install mxnet-cu92mkl==1.X.X` (for this you must have CUDA (https://developer.nvidia.com/cuda-zone) and preferably CUDNN (https://developer.nvidia.com/cudnn) configured on your system).
 
 It's recommended to install the most recent mxnet verison on your system.
 You can check which is the most recent version on:
