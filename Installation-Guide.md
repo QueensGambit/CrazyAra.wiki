@@ -25,12 +25,25 @@ or miniconda which is a more compact version of anaconda:
 ##### MXNET
 CrazyAra uses MXNET as it's Deep Learning Framework.
 
-To install it, start a terminal window / cmd.exe / powershell and type `pip install mxnet==1.X.X`  (where X stands for the version number e.g. `mxnet==1.4.1`). Alternatively, if you use conda or miniconda you can use `conda install mxnet==1.X.X`, instead.
+To install it, start a terminal window / cmd.exe / powershell and type
+
+ ```pip install mxnet==1.X.X```
+
+(where X stands for the version number e.g. `mxnet==1.4.1`). Alternatively, if you use conda or miniconda you can use
+
+ ```conda install mxnet==1.X.X```
+
+instead.
 
 If you have an Intel-CPU it's recommended to install the mkl-version MXNET via:
-`pip install mxnet-mkl==1.X.X`.
+
+```pip install mxnet-mkl==1.X.X```
+
 If you have also a NVIDIA graphics card please use
-`pip install mxnet-cu92mkl==1.X.X` (for this you must have CUDA (https://developer.nvidia.com/cuda-zone) and preferably CUDNN (https://developer.nvidia.com/cudnn) configured on your system).
+
+```pip install mxnet-cuXYmkl==1.X.X```
+
+(for this you must have CUDA (https://developer.nvidia.com/cuda-zone) and preferably CUDNN (https://developer.nvidia.com/cudnn) configured on your system).
 
 For more details follow the installation instructions on:
 * https://mxnet.apache.org/install/
