@@ -103,13 +103,14 @@ which is a graphical chess interface.
 
 ### Adding CrazyAra as an engine in CuteChess
 
-After installing CuteChess go to `Tools - > Settings`
-As the command you selected you python executable file.
-For the working directory select the downloaded release directory.
+After installing CuteChess go to `Tools - > Settings -> Engine Tab -> +`
+
+**Note**: You must set the `Command:` field to your python executable (e.g. `C:\Users\<UserName>\AppData\Local\Programs\Python\Python37\python.exe`) and the `Working Directory:` field to your `CrazyAra_X.X.X/` directory.
 
 ![add_engine](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/cutechess_add_engine.png)
 
-If everything is successful you should see the following settings under
+
+After switching to the advanced tab you should see the following or similar engine settings.
 
 `Configure Engine Tab->Advanced`
 
@@ -119,11 +120,12 @@ If the evaluation for one move takes too long on your hardware you can decrease 
 
 `nb_playouts_empty_pockets` and `nb_playouts_filled_pockets`.
 
-For a more detailed description about the eninge settings please visit:
+For a more detailed description about the engine settings please visit:
 
 https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings
 
 For starting a new game select `Game -> New` and choose `crazyhouse` as the variant.
+
 ![start_new_game](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/start_new_game.png)
 
 ### Trouble Shooting
