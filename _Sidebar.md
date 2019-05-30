@@ -14,4 +14,4 @@
   * [FAQ](https://github.com/QueensGambit/CrazyAra/wiki/FAQ)
 * **Stockfish 10 - Crazyhouse Self Play**
   * [Dataset](https://github.com/QueensGambit/CrazyAra/wiki/Stockfish-10:-Crazyhouse-Self-Play)
-  * [Strenght Evaluation](https://github.com/QueensGambit/CrazyAra/wiki/CrazyAraFish---Strength-Evaluation)
+  * [Strength Evaluation](https://github.com/QueensGambit/CrazyAra/wiki/CrazyAraFish---Strength-Evaluation)
