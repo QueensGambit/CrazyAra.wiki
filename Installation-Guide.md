@@ -131,9 +131,7 @@ After switching to the advanced tab you should see the following or similar engi
 ![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_settings.png)
 ![engine_settings_win10](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_options_win10.PNG)
 
-If the evaluation for one move takes too long on your hardware you can decrease the value for:
-
-`nb_playouts_empty_pockets` and `nb_playouts_filled_pockets`.
+The most important setting is to switch between CPU and GPU as well as setting the number of threads.
 
 For a more detailed description about the engine settings please visit:
 
@@ -142,6 +140,10 @@ https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings
 For starting a new game select `Game -> New` and choose `crazyhouse` as the variant.
 
 ![start_new_game](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/start_new_game.png)
+
+Congratulation! If everything went well you can either play vs CrazyAra yourself or generate engine vs engine games:
+
+![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/crazyara_playing.PNG)
 
 ### Trouble Shooting
 When running CrazyAra a `CrazyAra-log.txt` file is generated in `CrazyAra_X.X.X/` which logs info message and possible exception or error messages.
