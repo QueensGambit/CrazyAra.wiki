@@ -91,8 +91,9 @@ To install it use:
 * navigate to the `CrazyAra_X.X.X`-directory and press `Shift+RightMouseClick->Open PowerShell window here`.
 * run `python ./crazyara.py`
 
-![terminal_uci](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/crazyara_win10.png)
+![terminal_uci](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/crazyara_win10.PNG)
 
+Start the command: ``uci``, and you will be given the uci-options.
 Next you can type: ``isready``, and you should see the following output:
 ```
 isready
