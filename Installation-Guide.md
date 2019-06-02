@@ -122,13 +122,14 @@ After installing CuteChess go to `Tools - > Settings -> Engine Tab -> +`
 **Note**: You must set the `Command:` field to your python executable (e.g. `C:\Users\<UserName>\AppData\Local\Programs\Python\Python37\python.exe`) and the `Working Directory:` field to your `CrazyAra_X.X.X/` directory.
 
 ![add_engine](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/cutechess_add_engine.png)
-
+![add_engine_win10](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/add_engine_win10.PNG)
 
 After switching to the advanced tab you should see the following or similar engine settings.
 
 `Configure Engine Tab->Advanced`
 
 ![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_settings.png)
+![engine_settings_win10](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/engine_options_win10.PNG)
 
 If the evaluation for one move takes too long on your hardware you can decrease the value for:
 
