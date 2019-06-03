@@ -146,6 +146,6 @@ Congratulation! If everything went well you can either play vs CrazyAra yourself
 ![engine_settings](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/media/wiki/Install_Guide/crazyara_playing.PNG)
 
 ### Trouble Shooting
-When running CrazyAra a `CrazyAra-log.txt` file is generated in `CrazyAra_X.X.X/` which logs info message and possible exception or error messages.
+When running CrazyAra a `CrazyAra-log.txt` file is generated in `CrazyAra_X.X.X/` which logs info messages and possible exceptions or error messages.
 
-_If you run into any issue feel free to create a Github-Issue._
+_If you run into any issue feel free to create a [Github-Issue](https://github.com/QueensGambit/CrazyAra/issues/new)._
