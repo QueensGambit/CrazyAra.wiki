@@ -6,7 +6,7 @@ Supervised Training
 
  Using a constant learning rate 0.1 and dropping by factor 10 when no improvement was made on the validation dataset for a given period.
 * CrazyAra 0.2 uses a One-Cycle-Policy Learning rate schedule combined with a momentum schedule.
-The learning rate was determined using a lr-range test and the model was trained for seven epochs.
+The learning rate was determined using a lr-range test and the model was trained for seven epochs with a mini batch size of 1024.
 
 |             |                                       |
 :-------------------------:|:-------------------------:
