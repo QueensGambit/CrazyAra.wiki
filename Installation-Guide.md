@@ -1,6 +1,7 @@
 
 Installation Guide
 ------------------
+**Note:** _This installation guide only concerns the _CrazyAra_ python version. The more recent C++ version should work out of the box without any additional steps._
 
 ### Setup
 
