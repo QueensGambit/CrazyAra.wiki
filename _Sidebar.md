@@ -1,6 +1,7 @@
   * [Home](https://github.com/QueensGambit/CrazyAra/wiki)
   * [Installation](https://github.com/QueensGambit/CrazyAra/wiki/Installation-Guide)
   * [Engine Settings](https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings)
+  * [Command line usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage)
   * [Programmer's guide](https://github.com/QueensGambit/CrazyAra/wiki/Programmer's-guide)
   * **Neural Network**
     * [Input representation](https://github.com/QueensGambit/CrazyAra/wiki/Input-representation)
