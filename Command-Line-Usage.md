@@ -1,7 +1,7 @@
 Command Line Usage
 ------------------
 
-For most convenient usage it is recommended to use an external GUI (e.g. [Cute Chess](https://github.com/cutechess/cutechess), [XBoard](https://www.gnu.org/software/xboard/), [WinBoard](http://hgm.nubati.net/) if possible.
+For most convenient usage, it is recommended to use an external GUI (e.g. [Cute Chess](https://github.com/cutechess/cutechess), [XBoard](https://www.gnu.org/software/xboard/), [WinBoard](http://hgm.nubati.net/) if possible.
 
 However, to check if the engine is working properly, or for instance to run a position analysis, you can use the command line interface of the engine instead.
 
@@ -9,7 +9,7 @@ To start the engine from the command-line, you open a new command line window fr
 
 Now you can start the engine (Linux: `./CrazyAra`, Windows: `.\CrazyAra.exe`, Python-Version: `python crazyara.py`).
 
-After _CrazyAra's_ the welcome banner, you can use
+After _CrazyAra's_ welcome banner, you can use
 ```
 uci
 ```
