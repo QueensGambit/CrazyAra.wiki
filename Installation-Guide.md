@@ -113,7 +113,9 @@ info score cp 110 depth 9 nodes 257 time 8782 pv e2e4 e7e6 d2d4 d7d5 e4e5 g8e7 g
 bestmove e2e4
 ```
 
-If you want to play against CrazyAra or let it play against other engines you can install Cute-Chess (https://cutechess.com/, https://github.com/cutechess/cutechess)
+More information about using _CrazyAra_ from the command line can be found here: [Command line usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage)
+
+If you want to play against CrazyAra or let it play against other engines, you can install Cute-Chess (https://cutechess.com/, https://github.com/cutechess/cutechess)
 which is a graphical chess interface.
 
 ### Adding CrazyAra as an engine in CuteChess
