@@ -62,8 +62,8 @@ Command          | Action
 ---              | ---
 `root`           | Shows a list of available moves and their respective visits (n), initial probability (p), and evaluation (Q)
 `benchmark <X>`   | Runs a benchmark for `<X>` milli-seconds on a predefined list of positions. Afterwards a summary on the average and mean nodes per seconds (nps) and depth-search is given.
-`selfplay <N>`   | Only available if _CrazyAra_ was build with `-DUSE_RL=ON`. Generates `<N>` new games in self-play mode using the current loaded model. The training samples will be exported in the directory `data_<device>_<device_id>.zarr`.
-`arena <N>`      | Only available if _CrazyAra_ was build with `-DUSE_RL=ON`. Loads the contender model from the direectory specified in `Model_Directory_Contender` and runs `<N>` comparison matches between the current model. Afterwards a summary is given and either `keep` or `replace` is returned. In the case of `replace`, it is suggested that the current contender network should become the new generating network.
+`selfplay <N>`   | Only available if _CrazyAra_ was built with `-DUSE_RL=ON`. Generates `<N>` new games in self-play mode using the current loaded model. The training samples will be exported in the directory `data_<device>_<device_id>.zarr`.
+`arena <N>`      | Only available if _CrazyAra_ was built with `-DUSE_RL=ON`. Loads the contender model from the direectory specified in `Model_Directory_Contender` and runs `<N>` comparison matches between the current model. Afterwards a summary is given and either `keep` or `replace` is returned. In the case of `replace`, it is suggested that the current contender network should become the new generating network.
 
 
 More information about the UCI protocol can be found here:
