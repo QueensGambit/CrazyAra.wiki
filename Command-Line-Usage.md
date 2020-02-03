@@ -30,7 +30,7 @@ If the neural network was loaded successfully, it will reply:
 readyok
 ```
 
-By default the _CrazyAra_ is set to the default starting position for the define UCI_Variant.
+By default _CrazyAra_ is set to the default starting position for the defined UCI_Variant.
 In order to setup a specific game position in [Forsyth–Edwards Notation (FEN)](https://en.wikipedia.org/wiki/Forsyth%E2%80%93Edwards_Notation) use:
 ```
 position fen rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R/ w KQkq - 4 3
