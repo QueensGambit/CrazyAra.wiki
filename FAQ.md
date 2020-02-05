@@ -4,7 +4,7 @@ Frequently asked questions
 #### How many games has played CrazyAra against itself for training?
 _No, self played games have been used for training for release <= 0.6.0. The reason for this is by increasing the speed of the MCTS and appling improvements for the MCTS, the number of needed self played games are expected to be drasticly reduced._ 
 
-_The engine has been ported to C++ and over the course of reinforcement learning ~ 2.37 million self play games have been generated._
+_The engine has been ported to C++ and over the course of reinforcement learning ~ 2.37 million self-play games have been generated using three V100 GPUs._
 
 #### How has CrazyAra learnt from human games?
 _The neural network loss function is defined by two objectives. First it tries to predict the same move the human played in the position also called policy. The number of all possible moves is described as a one hot encoded vector in which each entry relates to a certain move in uci-notation. (see `LABELS` in [constants.py](https://github.com/QueensGambit/CrazyAra/blob/master/DeepCrazyhouse/src/domain/crazyhouse/constants.py)).
