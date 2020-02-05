@@ -2,7 +2,7 @@ Frequently asked questions
 --------------------------
 
 #### How many games has played CrazyAra against itself for training?
-_No, self played games have been used for training for release <= 0.6.0. The reason for this is by increasing the speed of the MCTS and appling improvements for the MCTS, the number of needed self played games are expected to be drasticly reduced._ 
+_No, self played games have been used for training for releases <= 0.6.0. The reason for this is by increasing the speed of the MCTS and appling improvements for the MCTS, the number of needed self played games are expected to be drasticly reduced._ 
 
 _The engine has been ported to C++ and over the course of reinforcement learning ~ 2.37 million self-play games have been generated using three V100 GPUs._
 
