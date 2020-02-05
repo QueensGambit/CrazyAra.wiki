@@ -3,9 +3,14 @@ Programmer's guide
 
 ## First steps
 
-* It's recommended to open the source code of this repository with an integrated development environment (IDE).
-The IDE which is mainly used for developing this project is [Pycharm](https://www.jetbrains.com/pycharm/).
-_But you can also use a different IDE such as [spyder](https://www.spyder-ide.org/) or advanced text editors like [vim](https://www.vim.org/) or [Notepad++](https://notepad-plus-plus.org/)._
+### C++
+The engine is written in C++ with the following [source directory](https://github.com/QueensGambit/CrazyAra/tree/master/engine/src).
+
+* Follow the [compilation instructions](https://github.com/QueensGambit/CrazyAra#compilation) on how to setup a working environment.
+
+### Python
+
+Parts of the project such as training neural networks and converting pgn-files into training data is still done in python. There is also a [MCTS search engine in python](https://github.com/QueensGambit/CrazyAra/tree/master/DeepCrazyhouse/src/domain/agent) which was used for releases <= 0.5.1.
 
 * Make sure you have installed the dependencies by following the [installation guide](https://github.com/QueensGambit/CrazyAra/wiki/Installation-Guide).
 
