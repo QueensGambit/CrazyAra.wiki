@@ -30,7 +30,13 @@ To install it, start a terminal window / cmd.exe / powershell and type
 
  ```pip install mxnet==1.X.X```
 
-(where X stands for the version number e.g. `mxnet==1.4.1`). Alternatively, if you use conda or miniconda you can use
+(where X stands for the version number e.g. `mxnet==1.4.1`).
+
+It's recommended to install the most recent mxnet verison on your system.
+You can check which is the most recent version on:
+https://pypi.org/project/mxnet/
+
+ Alternatively, if you use conda or miniconda you can use
 
  ```conda install mxnet==1.X.X```
 
@@ -47,16 +53,12 @@ If you have also a NVIDIA graphics card please use
 (for this you must have CUDA (https://developer.nvidia.com/cuda-zone) and preferably CUDNN (https://developer.nvidia.com/cudnn) configured on your system).
 
 For more details follow the installation instructions on:
-* https://mxnet.apache.org/install/
+* https://mxnet.apache.org/get_started/?
 
 **Note**
 You must install a version >= 1.3.1 otherwise you will get an error when loading neural network weights like:
 
 `MXNetError: Cannot find argument 'count_include_pad'`
-
-It's recommended to install the most recent mxnet verison on your system.
-You can check which is the most recent version on:
-https://pypi.org/project/mxnet/
 
 #### Verifying a working MXNET-Installation
 
