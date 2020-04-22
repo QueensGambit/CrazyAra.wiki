@@ -31,6 +31,7 @@ To install it, start a terminal window / cmd.exe / powershell and type
  ```pip install mxnet==1.X.X```
 
 (where X stands for the version number e.g. `mxnet==1.4.1`).
+If you also have python 2.7 installed on your system (e.g. on mac) you should replace `pip` with `pip3`.
 
 It's recommended to install the most recent mxnet verison on your system.
 You can check which is the most recent version on:
