@@ -56,7 +56,7 @@ go nodes <nodes>
 
 ### Additional non-standard UCI commands
 
-Furthermore, there are additional non-standard UCI commands available for releases >= 0.7.0**:
+Furthermore, there are additional non-standard UCI commands available for **releases >= 0.7.0**:
 
 Command          | Action
 ---              | ---
