@@ -20,7 +20,7 @@ _Of course there are many contradicting samples in the training data especially 
 Often people played different moves from the same position and sometimes a game was won and sometimes lost.
 The network should ideally converge to the best fit corresponding to the training data and roughly correspond to the lichess.org opening explorer.
 However simply memorising all the training data and replicating the opening explorer should be avoided.
-This phenomena is called overfitting and can be described by creating a telephone instead of actually learning the task and is indicated by a bad generalization ability.
+This phenomena is called overfitting and can be described by creating a telephone book instead of actually learning the task and is indicated by a bad generalization ability.
 In crazyhouse the number of possible moves is higher than chess and it's common to reach an new position between move 7 and 20._
 
 #### Has CrazyAra played Stockfish?
