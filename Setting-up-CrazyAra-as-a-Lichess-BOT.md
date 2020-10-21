@@ -40,7 +40,7 @@ However, you need to remove all dropping moves for crazyhouse in the pgn because
 
 BOT accounts have an additional overhead on lichess.org to reduce the amount of BOT vs BOT game traffic.
 
-In order to avoid that the engine flags in short time controls, it is recommend to change the `Move_Overhead`(ms) UCI option in the **config.yml** file.
+In order to avoid that the engine flags in short time controls, it is recommended to change the `Move_Overhead`(ms) UCI option in the **config.yml** file.
 ```python
 uci_options: {Move_Overhead: 500}
 ```
