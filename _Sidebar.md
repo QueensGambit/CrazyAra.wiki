@@ -3,6 +3,7 @@
   * [Engine Settings](https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings)
   * [Command line usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage)
   * [Programmer's guide](https://github.com/QueensGambit/CrazyAra/wiki/Programmer's-guide)
+  * [Setting up CrazyAra as a Lichess BOT](https://github.com/QueensGambit/CrazyAra/wiki/Setting-up-CrazyAra-as-a-Lichess-BOT)
   * **Neural Network**
     * [Input representation](https://github.com/QueensGambit/CrazyAra/wiki/Input-representation)
     * [Output representation](https://github.com/QueensGambit/CrazyAra/wiki/Output-representation)
