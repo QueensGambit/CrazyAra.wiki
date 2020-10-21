@@ -29,7 +29,6 @@ If everything works, the bot should reply instantly when looking up book moves.
 
 You can generate a new opening book using the polygot exectuable:
 * http://wbec-ridderkerk.nl/html/download.htm
-There is also youtube video on how to set it up on Windows:
 * https://www.youtube.com/watch?v=rskcUNoirPU
 
 For generating an opening book for crazyhouse with a given [pgn-file](https://raw.githubusercontent.com/QueensGambit/CrazyAra/master/etc/sf_self_play/1k_cz_lichess_startpos.pgn) you can use for instance:
