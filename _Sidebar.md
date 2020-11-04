@@ -1,10 +1,12 @@
   * [Home](https://github.com/QueensGambit/CrazyAra/wiki)
   * [Installation](https://github.com/QueensGambit/CrazyAra/wiki/Installation-Guide)
-  * [Engine Settings](https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings)
+  * [Engine settings](https://github.com/QueensGambit/CrazyAra/wiki/Engine-settings)
   * [Command line usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage)
+  * **Build instructions**
+    * [Build instructions](https://github.com/QueensGambit/CrazyAra/wiki/Compile-instructions)
   * [Programmer's guide](https://github.com/QueensGambit/CrazyAra/wiki/Programmer's-guide)
   * [Setting up CrazyAra as a Lichess BOT](https://github.com/QueensGambit/CrazyAra/wiki/Setting-up-CrazyAra-as-a-Lichess-BOT)
-  * **Neural Network**
+  * **Neural network**
     * [Input representation](https://github.com/QueensGambit/CrazyAra/wiki/Input-representation)
     * [Output representation](https://github.com/QueensGambit/CrazyAra/wiki/Output-representation)
     * [Model architecture](https://github.com/QueensGambit/CrazyAra/wiki/Model-architecture)
