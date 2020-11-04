@@ -58,7 +58,7 @@ go nodes <nodes>
 
 Furthermore, there are additional non-standard UCI commands available for **releases >= 0.6.0**:
 
-Command          | Description  | Required Build Parameter | Supported since
+Command          | Description  | Required Build Parameter | Supported Versions
 ---              | ---     | ---                      | ---
 `root`           | Shows a list of available moves and their respective visits (`n`), initial probability (`p`), and evaluation (`q`). By default all moves are ordered based on the initial network policy without any search. The `p` (policy/probability) entry tells how likely a certain move will be explored during search. If the UCI-options `Centi_Dirichlet_Epsilon` and `Centi_Node_Temperature` both to zero, you get the direct neural network probabilities without being affected by modifications or external noise. Noise or temperature scaling is used to encourage exploration. The column `n` tells how often each move was explored. The move with the most visits, will by default become the _best_ move after the search. The column `q` evaluates each move in a score ranging from -1 (lost) to +1 (won) in the perspective of the current player to move. `Q` is based on the average of all value evaluation of the respective subtree. Higher `q`-values will be explored more often and often end with the most visits. | - | **≥0.6.0**
 `benchmark <X>`   | Runs a benchmark for `<X>` milli-seconds on a predefined list of positions. Afterwards a summary on the average and mean nodes per seconds (nps) and depth-search is given. | - | **≥0.6.0**
