@@ -15,3 +15,12 @@ By default the native TensorRT back-end without MXNet is used.
 The CMake option `USE_RL` allows building the executable with reinforcement learning support and requires additional dependencies for exporting the generated data set.
 
 For all options, please refer to [**CMakeLists.txt**](https://github.com/QueensGambit/CrazyAra/blob/master/engine/CMakeLists.txt).
+
+---
+
+This guide is structured into three parts and is available for **Linux**, **Mac** and **Windows**.
+
+* [1. Download dependencies](https://github.com/QueensGambit/CrazyAra/wiki/1.-Download-dependencies)
+* [2. Download / build neural network inference library](https://github.com/QueensGambit/CrazyAra/wiki/2.-Build-neural-network-inference-library)
+* [3. Build _CrazyAra_ binary](https://github.com/QueensGambit/CrazyAra/wiki/3.-Build-CrazyAra-binary)
+
