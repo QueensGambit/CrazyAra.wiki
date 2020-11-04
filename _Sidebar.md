@@ -4,7 +4,7 @@
   * [Command line usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage)
   * **Build instructions**
     * [1. Download dependencies](https://github.com/QueensGambit/CrazyAra/wiki/1.-Download-dependencies)
-    * [2. Build neural network inference library](https://github.com/QueensGambit/CrazyAra/wiki/2.-Build-neural-network-inference-library)
+    * [2. Download / build neural network inference library](https://github.com/QueensGambit/CrazyAra/wiki/2.-Build-neural-network-inference-library)
     * [3. Build _CrazyAra_ binary](https://github.com/QueensGambit/CrazyAra/wiki/3.-Build-CrazyAra-binary)
   * [Programmer's guide](https://github.com/QueensGambit/CrazyAra/wiki/Programmer's-guide)
   * [Setting up CrazyAra as a Lichess BOT](https://github.com/QueensGambit/CrazyAra/wiki/Setting-up-CrazyAra-as-a-Lichess-BOT)
