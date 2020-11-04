@@ -1,11 +1,11 @@
 _CrazyAra_ can be build in different modes:
-* `MODE_CRAZYHOUSE`: Build with crazyhouse only support" (default)
+* `MODE_CRAZYHOUSE`: Build with crazyhouse only support" (**default**)
 * `MODE_CHESS`: Build with chess + chess960 only support"
 * `MODE_LICHESS`: Build with lichess variants support"
 * `MODE_POMMERMAN`: Build with [Pommerman](https://www.pommerman.com/) support
 
 and different neural network inference back-ends:
-* `BACKEND_TENSORRT`: Build with TensorRT back-end (default)
+* `BACKEND_TENSORRT`: Build with TensorRT back-end (**default**)
 * `BACKEND_MXNET`: Build with MXNet backend (Blas/IntelMKL/CUDA/TensorRT) support
 * `BACKEND_TORCH`: Build with Torch backend (CPU/GPU) support
 
