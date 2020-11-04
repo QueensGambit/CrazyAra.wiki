@@ -11,3 +11,7 @@ and different neural network inference back-ends:
 
 Only one of these mode can be active at a time with the exception that `BACKEND_MXNET` and `BACKEND_TENSORRT` can be active at a time.
 By default the native TensorRT back-end without MXNet is used.
+
+The CMake option `USE_RL` allows building the executable with reinforcement learning support and requires additional dependencies for exporting the generated data set.
+
+For all options, please refer to [**CMakeLists.txt**](https://github.com/QueensGambit/CrazyAra/blob/master/engine/CMakeLists.txt).
