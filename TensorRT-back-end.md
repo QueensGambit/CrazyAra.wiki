@@ -20,3 +20,7 @@ git clone https://github.com/QueensGambit/TensorRT
 ```shell
 export TENSORRT_PATH=<path>
 ```
+
+---
+Next part:
+* [3. Build _CrazyAra_ binary](https://github.com/QueensGambit/CrazyAra/wiki/3.-Build-CrazyAra-binary)
