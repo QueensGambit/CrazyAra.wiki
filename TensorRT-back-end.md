@@ -1,8 +1,13 @@
-**2.1. Installation of the library**
+**2.1. Installation of drivers**
 
 Install the TensorRT library from:
 * https://developer.nvidia.com/tensorrt
 
+Installation of corresponding CUDA version
+* https://developer.nvidia.com/cuda-downloads
+
+Installation of corresponding cuDNN version
+* https://developer.nvidia.com/cudnn
 
 **2.2. Clone the TensorRT repository**
 
