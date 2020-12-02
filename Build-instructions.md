@@ -14,6 +14,13 @@ By default the native TensorRT back-end without MXNet is used.
 
 The CMake option `USE_RL` allows building the executable with reinforcement learning support and requires additional dependencies for exporting the generated data set.
 
+Custom MCTS-Build options:
+
+|Build flag | Description|
+|---|---|
+|`MCTS_STORE_STATES`| Allows storing the states within the nodes. This highly memory consuming but can be beneficial for environments with a high do_action() runtime cost and either low memory consumption or low total number of nodes in the search tree.
+
+
 For all options, please refer to [**CMakeLists.txt**](https://github.com/QueensGambit/CrazyAra/blob/master/engine/CMakeLists.txt).
 
 ---
