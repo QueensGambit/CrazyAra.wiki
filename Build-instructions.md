@@ -18,9 +18,9 @@ Custom MCTS-Build options:
 
 |Build flag | Description|
 |---|---|
-|`MCTS_STORE_STATES`| Allows storing the states within the nodes. This highly memory consuming but can be beneficial for environments with a high do_action() runtime cost and either low memory consumption or low total number of nodes in the search tree.
+|`MCTS_STORE_STATES`| Allows storing the states within the nodes. This is highly memory consuming but can be beneficial for environments with a high do_action() runtime cost and either low memory consumption or low total number of nodes in the search tree.
 |`MCTS_SINGLE_PLAYER`| The MCTS is only computed for a single player. The value won't be negated during back-propagation.
-
+|`MCTS_TB_SUPPORT`| The MCTS uses tablebases support during search.
 
 For all options, please refer to [**CMakeLists.txt**](https://github.com/QueensGambit/CrazyAra/blob/master/engine/CMakeLists.txt).
 
