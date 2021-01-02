@@ -9,6 +9,7 @@
    sudo apt-get install -y build-essential git
    sudo apt-get install -y libopenblas-dev liblapack-dev
    sudo apt-get install -y graphviz
+   sudo apt-get install -y google-perftools
    ```
    
    Download the latest source code of the MXNet release page:
