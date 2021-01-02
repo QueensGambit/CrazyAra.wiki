@@ -11,11 +11,15 @@
    sudo apt-get install -y graphviz
    ```
    
+   Download the latest source code of the MXNet release page:
+   *    https://mxnet.incubator.apache.org/get_started/download
+
+   or pull the latest updates from GitHub:
    ```bash
    git clone https://github.com/apache/incubator-mxnet --recursive
    ```
    
-   [IntelMKL](https://github.com/intel/mkl-dnn): ```make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKL=1```
+   [IntelMKL](https://github.com/intel/mkl-dnn): ```make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKLDNN=1 USE_BLAS=mkl USE_INTEL_PATH=/opt/intel/oneapi USE_GPERFTOOLS=1```
    
    [CUDA](https://developer.nvidia.com/cuda-zone) / [cuDNN](https://developer.nvidia.com/cudnn): ```make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKL=0 USE_CUDA=1 USE_CUDNN=1```
    
