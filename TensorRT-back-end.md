@@ -9,13 +9,7 @@ Installation of corresponding **CUDA** version
 Installation of corresponding **cuDNN** version
 * https://developer.nvidia.com/cudnn
 
-**2.2. Clone the TensorRT repository**
-
-```shell
-git clone https://github.com/QueensGambit/TensorRT
-```
-
-**2.3. Setup the `TENSORRT_PATH`**
+**2.2. Setup the `TENSORRT_PATH`**
 
 ```shell
 export TENSORRT_PATH=<path>
