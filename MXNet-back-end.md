@@ -1,6 +1,6 @@
 ## Linux
 
-2.1. Build the MXNet C++ package. Building with OpenCV is not required:
+**2.1. Build the MXNet C++ package. Building with OpenCV is not required:**
 
    Install the prerequesites (e.g. for IntelMKL):
    * https://github.com/intel/mkl-dnn/releases
@@ -31,9 +31,15 @@
    *   IntelMKL: <https://github.com/apache/incubator-mxnet/blob/master/docs/python_docs/python/tutorials/performance/backend/mkldnn/mkldnn_readme.md>
 
 
+**2.2. Setup the `MXNET_PATH`**
+
+```bash
+export MXNET_PATH=<path_to_mxnet>/incubator-mxnet/
+```
+
 ## Windows
 
-2.1. Build the **MXNet C++ package**
+**2.1. Build the **MXNet C++ package****
 
 Install all preliminaries and depending on your preference follow the CUDA or MKL guide.
 
@@ -87,6 +93,12 @@ python OpWrapperGenerator.py "\your\build\Release\libmxnet.dll"
 ```
 If this doesn't work on your system due to encoding errors, you can try downloading the file instead:
 * https://github.com/dmlc/MXNet.cpp/blob/master/include/mxnet-cpp/op.h
+
+**2.2. Setup the `MXNET_PATH`**
+
+```bash
+export MXNET_PATH=<path_to_mxnet>/incubator-mxnet/
+```
 
 ---
 Next part:
