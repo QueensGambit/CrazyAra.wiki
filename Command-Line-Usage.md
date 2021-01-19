@@ -64,7 +64,7 @@ Command          | Description  | Required Build Parameter | Supported Versions
 `benchmark <X>`   | Runs a benchmark for `<X>` milli-seconds on a predefined list of positions. Afterwards a summary on the average and mean nodes per seconds (nps) and depth-search is given. | - | **≥0.6.0**
 `selfplay <N>`   | Generates `<N>` new games in self-play mode using the current loaded model. The training samples will be exported in the directory `data_<device>_<device_id>.zarr`. If `<N> == 0`, then an arbitrary amount of games will be generated until all samples of a single export file are filled. The number of samples is `Selfplay_Number_Chunks * Selfplay_Chunk_Size` and defined as UCI-options. | `-DUSE_RL=ON` | **≥0.7.0**
 `arena <N>`      | Loads the contender model from the direectory specified in `Model_Directory_Contender` and runs `<N>` comparison matches between the current model. Afterwards a summary is given and either `keep` or `replace` is returned. In the case of `replace`, it is suggested that the current contender network should become the new generating network. | `-DUSE_RL=ON` | **≥0.7.0**
-`tree <maxDepth> <filename.gv>` | Exports the current search tree as a .gv file. Next the file can be rendered e.g. via: `dot -Tpng tree.gv -o tree.png` | - | **≥0.8.0**
+`tree <maxDepth> <filename.gv>` | Exports the current search tree as a .gv file. Next the file can be rendered e.g. via: `dot -Tpng tree.gv -o tree.png` | - | **≥0.9.0**
 
 More information about the UCI protocol can be found here:
 * http://wbec-ridderkerk.nl/html/UCIProtocol.html
