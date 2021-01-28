@@ -3,6 +3,7 @@ _CrazyAra_ can be build in different modes:
 * `MODE_CHESS`: Build with chess + chess960 only support"
 * `MODE_LICHESS`: Build with lichess variants support"
 * `MODE_POMMERMAN`: Build with [Pommerman](https://www.pommerman.com/) support
+* `MODE_OPEN_SPIEL`: Build with [OpenSpiel](https://github.com/deepmind/open_spiel/tree/master/open_spiel/games) game interface support.
 
 and different neural network inference back-ends:
 * `BACKEND_TENSORRT`: Build with TensorRT back-end **(default)**
