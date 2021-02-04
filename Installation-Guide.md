@@ -1,7 +1,7 @@
 
 Installation Guide
 ------------------
-**Note:** _This installation guide only concerns the _CrazyAra_ python version ([CrazyAra **<=0.5.1**](https://github.com/QueensGambit/CrazyAra/releases/tag/0.5.1)). For more recent C++ versions, you only need to download and extract the release and model file. Next you move the model file into the `model` directory. See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage) on how to start the executable from the command line._
+ :warning: **Note:** _This installation guide only concerns the _CrazyAra_ python version ([CrazyAra **<=0.5.1**](https://github.com/QueensGambit/CrazyAra/releases/tag/0.5.1)). For more recent C++ versions, you only need to download and extract the release and model file. Next you move the model file into the `model` directory. See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage) on how to start the executable from the command line._
 
 ### Setup
 
