@@ -54,6 +54,16 @@ go depth <ply-depth>
 go nodes <nodes>
 ```
 
+To start an infinite search use:
+```
+go infinite
+```
+
+The search can also be stopped using:
+```
+stop
+```
+
 ### Additional non-standard UCI commands
 
 Furthermore, there are additional non-standard UCI commands available for **releases >= 0.6.0**:
