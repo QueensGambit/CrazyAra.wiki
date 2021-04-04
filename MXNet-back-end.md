@@ -20,9 +20,15 @@
    git clone https://github.com/apache/incubator-mxnet --recursive
    ```
    
-   [IntelMKL](https://github.com/intel/mkl-dnn): ```make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKLDNN=1 USE_BLAS=mkl USE_INTEL_PATH=/opt/intel/oneapi USE_GPERFTOOLS=1```
+   [IntelMKL](https://github.com/intel/mkl-dnn): 
+```
+make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKLDNN=1 USE_BLAS=mkl USE_INTEL_PATH=/opt/intel/oneapi USE_GPERFTOOLS=1
+```
    
-   [CUDA](https://developer.nvidia.com/cuda-zone) / [cuDNN](https://developer.nvidia.com/cudnn): ```make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKL=0 USE_CUDA=1 USE_CUDNN=1```
+   [CUDA](https://developer.nvidia.com/cuda-zone) / [cuDNN](https://developer.nvidia.com/cudnn): 
+```
+make -j $(nproc) USE_CPP_PACKAGE=1 USE_OPENCV=0 USE_MKL=0 USE_CUDA=1 USE_CUDNN=1
+```
    
    _You might have to reduce the number of jobs to run in paralell e.g. `-j 4` if you run out of memory (RAM) during building. Building the MXNet-C++ examples is not required._
    
@@ -79,7 +85,7 @@ cmake -G "Visual Studio 15 Win64" -DUSE_CUDA=0 -DUSE_CUDNN=0 -DUSE_NVRTC=0^
  -DUSE_CPP_PACKAGE=1 -DUSE_OPENCV=0 -DUSE_OPENMP=1 -DUSE_PROFILER=1^
  -DUSE_BLAS=mkl -DUSE_LAPACK=1 -DUSE_DIST_KVSTORE=0 -DCUDA_ARCH_NAME=All^
  -DUSE_MKLDNN=1 -DCMAKE_BUILD_TYPE=Release^
- -DMKL_ROOT="C:\Program Files (x86)\IntelSWTools\compilers_and_libraries\windows\mkl" ..
+ -DMKL_ROOT="C:\Program Files (x86)\Intel\oneAPI\mkl\latest" ..
 ```
 
 Start the building process:
