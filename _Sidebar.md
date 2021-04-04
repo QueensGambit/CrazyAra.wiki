@@ -20,6 +20,7 @@
   * **Strength evaluation**
     * [v0.2.0](https://github.com/QueensGambit/CrazyAra/wiki/v0.2.0)
     * [v0.3.1](https://github.com/QueensGambit/CrazyAra/wiki/v0.3.1)
+    * [v0.5.0](https://github.com/QueensGambit/CrazyAra/wiki/v0.5.0)
     * [v0.7.0](https://github.com/QueensGambit/CrazyAra/wiki/v0.7.0)
     * [v0.8.4](https://github.com/QueensGambit/CrazyAra/wiki/v0.8.4)
   * [FAQ](https://github.com/QueensGambit/CrazyAra/wiki/FAQ)
