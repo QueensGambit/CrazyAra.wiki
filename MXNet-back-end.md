@@ -110,6 +110,15 @@ If this doesn't work on your system due to encoding errors, you can try download
 export MXNET_PATH=<path_to_mxnet>/incubator-mxnet/
 ```
 
+
+## Mac
+
+### MKL-Backend
+```
+LIBRARY_PATH=$(brew --prefix llvm)/lib/ make -j $(sysctl -n hw.ncpu) CC=$(brew --prefix llvm)/bin/clang CXX=$(brew --prefix llvm)/bin/clang++ USE_OPENCV=0 USE_OPENMP=1 USE_MKLDNN=1 USE_BLAS=apple USE_INTEL_PATH=/opt/intel/oneapi USE_CPP_PACKAGE=1 CPATH=$CPATH:/usr/local/opt/openblas/include;/opt/intel/oneapi/latest/mkl/include MKL_ROOT=/opt/intel/oneapi/latest/mkl
+```
+
+
 ---
 Next part:
 * [3. Build _CrazyAra_ binary](https://github.com/QueensGambit/CrazyAra/wiki/3.-Build-CrazyAra-binary)
