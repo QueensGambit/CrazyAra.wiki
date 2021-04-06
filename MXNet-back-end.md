@@ -92,7 +92,7 @@ cmake -G "Visual Studio 15 Win64" -T host=x64 -DUSE_CUDA=0 -DUSE_CUDNN=0 -DUSE_N
  -DUSE_MKLDNN=1 -DUSE_BLAS=open -DCMAKE_BUILD_TYPE=Release^
  -DCMAKE_INSTALL_PREFIX="C:\lib\googletest-release-1.10.0\build"^
  -DCMAKE_INSTALL_PREFIX="C:\lib\pthreads\Pre-built.2"^
- -DBUILD_CPP_EXAMPLES=0^
+ -DBUILD_CPP_EXAMPLES=1^
  -DMKL_INCLUDE_DIR="C:\Program Files (x86)\Intel\oneAPI\mkl\latest\include"^
  -DMKL_ROOT="C:\Program Files (x86)\Intel\oneAPI\mkl\latest" ..
 ```
