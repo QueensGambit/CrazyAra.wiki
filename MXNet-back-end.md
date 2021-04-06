@@ -115,7 +115,7 @@ export MXNET_PATH=<path_to_mxnet>/incubator-mxnet/
 
 ### MKL-Backend
 ```
-LIBRARY_PATH=$(brew --prefix llvm)/lib/ make -j $(sysctl -n hw.ncpu) CC=$(brew --prefix llvm)/bin/clang CXX=$(brew --prefix llvm)/bin/clang++ USE_OPENCV=0 USE_OPENMP=1 USE_MKLDNN=1 USE_BLAS=apple USE_INTEL_PATH=/opt/intel/oneapi USE_CPP_PACKAGE=1 CPATH=$CPATH:/usr/local/opt/openblas/include;/opt/intel/oneapi/latest/mkl/include MKL_ROOT=/opt/intel/oneapi/latest/mkl
+LIBRARY_PATH=$(brew --prefix llvm)/lib/ make -j $(sysctl -n hw.ncpu) CC=$(brew --prefix llvm)/bin/clang CXX=$(brew --prefix llvm)/bin/clang++ USE_OPENMP=1 USE_MKLDNN=1 USE_BLAS=apple USE_INTEL_PATH=/opt/intel/oneapi USE_CPP_PACKAGE=1 CPATH=$CPATH:/usr/local/opt/openblas/include MKL_ROOT=/opt/intel/oneapi/mkl/latest USE_OPENCV=0 BUILD_CPP_EXAMPLES=0 USE_CUDA=0 USE_CUDNN=0
 ```
 
 
