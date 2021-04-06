@@ -80,6 +80,11 @@ cmake -G "Visual Studio 15 2017 Win64" -T cuda=10.1,host=x64^
 ```
 ### MKL-Backend
 * MKL: https://github.com/apache/incubator-mxnet/blob/e65fc4bee5b8602b38ba2e419a4ea2e5ce5b7e9a/docs/python_docs/python/tutorials/performance/backend/mkldnn/mkldnn_readme.md
+
+```bash
+set OpenBLAS_HOME=C:\utils\OpenBLAS
+```
+
 ```bash
 cmake -G "Visual Studio 15 Win64" -T host=x64 -DUSE_CUDA=0 -DUSE_CUDNN=0 -DUSE_NVRTC=0^
  -DUSE_CPP_PACKAGE=1 -DUSE_OPENCV=0 -DUSE_OPENMP=1 -DUSE_PROFILER=1^
@@ -95,6 +100,13 @@ cmake -G "Visual Studio 15 Win64" -T host=x64 -DUSE_CUDA=0 -DUSE_CUDNN=0 -DUSE_N
 Start the building process:
 ```
 msbuild mxnet.sln /p:Configuration=Release;Platform=x64 /maxcpucount
+```
+
+### Trouble Shoouting
+* If you encounter a out of heap memory error, you should remove `/maxcpucount` and add the following target properties in the CMakeLists.txt file.
+```
+set_target_properties(mxnet PROPERTIES COMPILE_FLAGS "/bigobj")
+set_target_properties(mxnet PROPERTIES COMPILE_FLAGS "-d2SSAOptimizer-")
 ```
 
 Generate the "op.h" file:
