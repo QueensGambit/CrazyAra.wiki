@@ -1,5 +1,52 @@
-Engine settings
+Engine settings Release 0.9.0
 ---------------
+
+* General notice: All options with the prefix **Centi** are divided by 100 and express a floating number.
+
+| Parameter | Description | Type | Default |
+|-|-|-|-|
+| Allow_Early_Stopping | Allows to stop the search early during a match if a lot of nodes has been reused from the previous search. | check | true |
+| Batch_Size | Batch-Size which is used for neural network inference. | spin | 16 |
+| Centi_CPuct_Init | Initial value for the CPuct exploration parameter. CPuct is used in the node selection formula. | spin | 250 |
+| Centi_Dirichlet_Epsilon | Amount of Dirichlet noise which is applied to the policy distribution of the root node. A value 0 means that no Dirichlet noise is used.  | spin | 0 |
+| Centi_Dirichlet_Alpha | Alpha value for the Dirichlet noise which can be applied to the policy distribution of the root node. | spin | 20 |
+| Centi_Epsilon_Checks | Percentage of how many random exploration simulations are performed. In this case unexplored checking moves are explored first.  | spin | 1 |
+| Centi_Epsilon_Greedy | Percentage of how many random exploration simulations are performed during the search. Random sampling starts after every node legal action has been visited at least once. | spin | 5 |
+| Centi_Node_Temperature | Temperature sclaing which is applied on to the policy distribution. A value < 100 sharpens the distribution in results in a deeper search,  while a value > 100 flattens distributions and results in a broader search. A value of 100 applies no effect.  | spin | 170 |
+| Centi_Q_Value_Weight | Weighting parameter of using the Q-Value for move selection after the MCTS search has been performed. The Q-Values are only considered  for the top 1 and top 2 candidate move. A value of 0 means that only simulation counts are used for final move selection. | spin | 100 |
+| Centi_Quantile_Clipping | Sets the probability of the final search result for all moves with in the given lower quantil to 0. This option can be used to avoid  sampling blunder moves on accident if Temperature_Moves != 0. A value of 0 has no effect. | spin | 25 |
+| Centi_Random_Move_Factor | Adds a or substract a random amount of the pre-defined move time. This can be used to increase the diversity of games e.g. during RL.  A value of 0 has no effect. | spin | 0 |
+| Centi_Temperature | Temperature scaling applied on the move selection distribution after the search. A value of 100 has no effect.  A value < 100 sharpens the distribution while a value > 100 falttens the distribution. | spin | 170 |
+| Centi_Temperature_Decay | Exponential decay applied on the initial Centi_Temperature parameter. The decay is applied after every move by Black.  A value of 100 applies no decay. | spin | 92 |
+| Centi_U_Init_Divisor | Parameter used for dividing the U-Values in the node selection formula to avoid division by 0. | spin | 100 |
+| Centi_Virtual_Loss | Amount of virtual losses applied while creating a batch during the search. | spin | 100 |
+| Context | Computation context where the neural inference is performed. Only available for the MXNet mode with GPU enabled.  (Options: "gpu", "cpu"). | spin | 100 |
+| CPuct_Base | Hyperparemeter for increasing the Cpuct search parameter during the search.  | spin | gpu |
+| First_Device_ID | Used for Multi-GPU systems to select the first GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will be used during the search. A value of 0 refers to the first GPU. | spin | 0 |
+| Fixed_Movetime | Can be used to enforce a fixed movetime per move. Note that Move_Overhead is still taken into effect. A value of 0 disables this Option. | spin | 0 |
+| Last_Device_ID | Used for Multi-GPU systems to select the last GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will  be used during the search. A value of 0 refers to the first GPU. | spin | 0 |
+| Log_File | Log file where the UCI communcication can be stored. | string |  |
+| Max_Search_Depth | Currently disabled. There is no limit of the search depth. | spin | 99 |
+| MCTS_Solver | Enables or disables the terminal solver for finding forced mates, draws, or table base entry points. | check | true |
+| Model_Directory | Directory where the neural network is being searched. Note that the default path loads the neural network relative  to the current working directory. | string | model/crazyhouse |
+| Move_Overhead | Assumed move overhead in ms for every move. | spin | 20 |
+| MultiPV | Enables mulitiple principal variations during the search. The variations are ordered according to preference. | spin | 1 |
+| Nodes | Can be used to enforce a fixed number of nodes per move. A value of 0 disables this Option.  Note that multiple terminal simulations are not counted as additional nodes. | spin | 0 |
+| Precision | Precision used for neural network inference. Float16 should result in faster inference time on all GPUs while resulting  in almost no downside regarding the quality of inference result. Int8 results in faster inference time,  especially on some GPUs as well on CPU only back-ends but comes with a noticeable quality decline of the inference result. | spin | float16 |
+| Reuse_Tree | Option to enable or disable reusing the search tree / search graph for future searches. | check | true |
+| Temperature_Moves | Number of moves where temperature scaling and random sampling on the move selection distribution after the search is performed. A value of 0 means that always the best move according to the search is chosen. | spin | 0 |
+| Use_NPS_Time_Manager | Enable or disables the time manager which is based on measuring the rolling average of the nodes per seconds. | check | true |
+| Search_Type | Search algorithm which is used for the search. MCTS relates to Monte-Carlo Tree Search without transposition table usage. MCGS relates to Monte-Carlo graph search which uses transpositions to join nodes for differenct search paths. | combo | mcgs |
+| Simulations | Can be used to enforce a fixed number of simulations per move. A value of 0 disables this Option.  Note that multiple terminal simulations are not counted as simulations.  Can be used in combination with Nodes > 0.  Note that the number of nodes is always greater or equal to the number of nodes in the tree / graph. | spin | 0 |
+| SyzygyPath | Path where the Syzygy tablebases are located. There exists Syzygy tablebases for chess, chess960, atomic and antichess. | spin | `<empty>` |
+| Threads | Number of threads that are used to allocate the mini-batch for each inference device,  i.e. if multiple devices are used at once, the number of active threads is increased and is at least as much as the number of devices. | spin | 2 |
+| UCI_Variant | Selected chess variant. Currently ClassicAra only support standard chess, while CrazyAra only support crazyhouse. | combo | crazyhouse / chess |
+| Use_Raw_Network | If active, the engine performs only one network evaluation and plays the legal move which has the highest value in the policy distribution. Note that the value evaluation is fully disregarded for move selection in this case. | check | false |
+
+Engine settings (Python) <=v0.x.x
+---------------
+
+
 The Monte-Carlo-Tree-Search runs playouts also called simulations in the search tree and updates the node statistics.
 final move is chosen according to the visit count of each direct child node.
 One playout is defined as expanding one new node in the tree. In the case of chess this means evaluating a new board position.
