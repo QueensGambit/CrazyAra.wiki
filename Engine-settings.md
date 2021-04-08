@@ -43,7 +43,7 @@ Engine settings Release 0.9.0
 | UCI_Variant | Selected chess variant. Currently ClassicAra only support standard chess, while CrazyAra only support crazyhouse. | combo | crazyhouse / chess |
 | Use_Raw_Network | If active, the engine performs only one network evaluation and plays the legal move which has the highest value in the policy distribution. Note that the value evaluation is fully disregarded for move selection in this case. | check | false |
 
-Engine settings (Python) <=v0.x.x
+Engine settings CrazyAra <=0.5.1 (Python)
 ---------------
 
 
