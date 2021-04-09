@@ -20,8 +20,8 @@ Engine settings Release 0.9.0
 | Centi_Temperature_Decay | Exponential decay applied on the initial Centi_Temperature parameter. The decay is applied after every move by Black.  A value of 100 applies no decay. | spin | 92 |
 | Centi_U_Init_Divisor | Parameter used for dividing the U-Values in the node selection formula to avoid division by 0. | spin | 100 |
 | Centi_Virtual_Loss | Amount of virtual losses applied while creating a batch during the search. | spin | 100 |
-| Context | Computation context where the neural inference is performed. Only available for the MXNet mode with GPU enabled.  (Options: "gpu", "cpu"). | combo | 100 |
-| CPuct_Base | Hyperparemeter for increasing the Cpuct search parameter during the search.  | spin | gpu |
+| Context | Computation context where the neural inference is performed. Only available for the MXNet mode with GPU enabled.  (Options: "gpu", "cpu"). | combo | gpu |
+| CPuct_Base | Hyperparemeter for increasing the Cpuct search parameter during the search.  | spin | 19652 |
 | First_Device_ID | Used for Multi-GPU systems to select the first GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will be used during the search. A value of 0 refers to the first GPU. | spin | 0 |
 | Fixed_Movetime | Can be used to enforce a fixed movetime per move. Note that Move_Overhead is still taken into effect. A value of 0 disables this Option. | spin | 0 |
 | Last_Device_ID | Used for Multi-GPU systems to select the last GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will  be used during the search. A value of 0 refers to the first GPU. | spin | 0 |
