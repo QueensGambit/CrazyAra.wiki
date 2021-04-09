@@ -22,9 +22,9 @@ Engine settings Release 0.9.0
 | Centi_Virtual_Loss | Amount of virtual losses applied while creating a batch during the search. | spin | 100 |
 | Context | Computation context where the neural inference is performed. Only available for the MXNet mode with GPU enabled.  (Options: "gpu", "cpu"). | combo | gpu |
 | CPuct_Base | Hyperparemeter for increasing the Cpuct search parameter during the search.  | spin | 19652 |
-| First_Device_ID | Used for Multi-GPU systems to select the first GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will be used during the search. A value of 0 refers to the first GPU. | spin | 0 |
+| First_Device_ID | Used for Multi-GPU systems to select the first GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will be used during the search. A value of 0 refers to the first GPU. :warning: Changing to a new GPU requires generating a new trt-file ([#76](https://github.com/QueensGambit/CrazyAra/issues/76)). | spin | 0 |
 | Fixed_Movetime | Can be used to enforce a fixed movetime per move. Note that Move_Overhead is still taken into effect. A value of 0 disables this Option. | spin | 0 |
-| Last_Device_ID | Used for Multi-GPU systems to select the last GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will  be used during the search. A value of 0 refers to the first GPU. | spin | 0 |
+| Last_Device_ID | Used for Multi-GPU systems to select the last GPU. All GPUs with indices First_Device_ID >= Index >= Last_Device_ID will  be used during the search. A value of 0 refers to the first GPU. :warning: Changing to a new GPU requires generating a new trt-file ([#76](https://github.com/QueensGambit/CrazyAra/issues/76)). | spin | 0 |
 | Log_File | Log file where the UCI communcication can be stored. | string |  |
 | Max_Search_Depth | Currently disabled. There is no limit of the search depth. | spin | 99 |
 | MCTS_Solver | Enables or disables the terminal solver for finding forced mates, draws, or table base entry points. | check | true |
@@ -32,7 +32,7 @@ Engine settings Release 0.9.0
 | Move_Overhead | Assumed move overhead in ms for every move. | spin | 20 |
 | MultiPV | Enables mulitiple principal variations during the search. The variations are ordered according to preference. | spin | 1 |
 | Nodes | Can be used to enforce a fixed number of nodes per move. A value of 0 disables this Option.  Note that multiple terminal simulations are not counted as additional nodes. | spin | 0 |
-| Precision | Precision used for neural network inference. Float16 should result in faster inference time on all GPUs while resulting  in almost no downside regarding the quality of inference result. Int8 results in faster inference time,  especially on some GPUs as well on CPU only back-ends but comes with a noticeable quality decline of the inference result. | spin | float16 |
+| Precision | Precision used for neural network inference. Float16 should result in faster inference time on all GPUs while resulting  in almost no downside regarding the quality of inference result. Int8 results in faster inference time,  especially on some GPUs as well on CPU only back-ends but comes with a noticeable quality decline of the inference result. :warning: Changing to a new precision requires generating a new trt-file on the TensorRT-backend. | spin | float16 |
 | Reuse_Tree | Option to enable or disable reusing the search tree / search graph for future searches. | check | true |
 | Temperature_Moves | Number of moves where temperature scaling and random sampling on the move selection distribution after the search is performed. A value of 0 means that always the best move according to the search is chosen. | spin | 0 |
 | Use_NPS_Time_Manager | Enable or disables the time manager which is based on measuring the rolling average of the nodes per seconds. | check | true |
