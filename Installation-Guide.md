@@ -29,7 +29,7 @@ open ~/.bashrc
 # add DYLD_LIBRARY_PATH, replace <crazyara-install-path> with your user installation directory of CrazyAra
 export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:<crazyara-install-path>
 
-# update bashrc
+# apply updates of the bashrc file
 source ~/.bashrc
  ```
 
