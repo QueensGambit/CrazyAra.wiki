@@ -10,6 +10,16 @@ The first engine startup may take several minutes (related issue [#54](https://g
 This is because the TensorRT-backend will generate hardware specific neural inference files.
 Therefore, it is recommended to first start the engine from the command-line (e.g. power-shell, terminal) and issue the command `isready`.
 
+### Post-Installation Steps for Mac
+
+Open a terminal in the unzipped release directory and move `libomp.dylib` into a library search directory.
+
+```bash
+mv libomp.dylib /usr/local/lib
+```
+Alternatively, you may modifiy your  `LD_LIBRARY_PATH`.
+
+
 See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage) for detailed information.
 
 ### Setup
