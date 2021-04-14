@@ -14,14 +14,13 @@ See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-L
 
 ### Post-Installation Steps for Mac
 
-Open a terminal in the unzipped release directory and move `libomp.dylib` into a library search directory.
+Open a terminal in the unzipped release directory and move `libomp.dylib` and `libc++.1.dylib` into a library search directory.
 
 ```bash
-mv libomp.dylib /usr/local/lib
-mv libc++.1.dylib /usr/local/lib
+mv libomp.dylib libc++.1.dylib /usr/local/lib
 ```
 
-Alternatively, you may modifiy your  `DYLD_LIBRARY_PATH`.
+Alternatively, you may modifiy your `DYLD_LIBRARY_PATH`.
 
 ```bash
 # open the bashrc file
