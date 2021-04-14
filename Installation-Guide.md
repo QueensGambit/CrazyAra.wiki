@@ -19,7 +19,18 @@ Open a terminal in the unzipped release directory and move `libomp.dylib` into a
 ```bash
 mv libomp.dylib /usr/local/lib
 ```
-Alternatively, you may modifiy your  `LD_LIBRARY_PATH`.
+Alternatively, you may modifiy your  `DYLD_LIBRARY_PATH` by adding the following.
+
+```bash
+# open the bashrc file
+open ~/.bashrc
+
+# add DYLD_LIBRARY_PATH, replace <crazyara-install-path> with your user installation directory of CrazyAra
+export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:<crazyara-install-path>
+
+# update bashrc
+source ~/.bashrc
+ ```
 
 ### Setup
 
