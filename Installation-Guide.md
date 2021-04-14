@@ -19,7 +19,7 @@ Open a terminal in the unzipped release directory and move `libomp.dylib` into a
 ```bash
 mv libomp.dylib /usr/local/lib
 ```
-Alternatively, you may modifiy your  `DYLD_LIBRARY_PATH` by adding the following.
+Alternatively, you may modifiy your  `DYLD_LIBRARY_PATH`.
 
 ```bash
 # open the bashrc file
