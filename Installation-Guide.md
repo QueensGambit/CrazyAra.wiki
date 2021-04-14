@@ -12,7 +12,7 @@ Therefore, it is recommended to first start the engine from the command-line (e.
 
 See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage) for detailed information.
 
-### Post-Installation Steps for Mac
+### Post-Installation Steps for Mac (C++ Version)
 
 Open a terminal in the unzipped release directory and move `libomp.dylib` and `libc++.1.dylib` into a library search directory.
 
