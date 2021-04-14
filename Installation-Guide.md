@@ -18,7 +18,9 @@ Open a terminal in the unzipped release directory and move `libomp.dylib` into a
 
 ```bash
 mv libomp.dylib /usr/local/lib
+mv libc++.1.dylib /usr/local/lib
 ```
+
 Alternatively, you may modifiy your  `DYLD_LIBRARY_PATH`.
 
 ```bash
