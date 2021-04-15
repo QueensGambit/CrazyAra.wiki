@@ -136,7 +136,7 @@ By default, the **libmxnet.so** file, will refer to `/usr/local/opt/llvm/lib/` w
 
 We can use `install_name_tool` to update the library search path.
 
- ```shell
+ ```bash
 install_name_tool -add_rpath @executable_path/. libmxnet.so
 install_name_tool -change /usr/local/opt/llvm/lib/libomp.dylib @rpath/libomp.dylib libmxnet.so
 install_name_tool -change /usr/local/opt/llvm/lib/libc++.1.dylib @rpath/libc++.1.dylib libmxnet.so
@@ -144,7 +144,7 @@ install_name_tool -add_rpath @executable_path/. libc++abi.1.dylib
 ```
 
 **Before:**
-```shell
+```bash
 otool -L libmxnet.so 
 libmxnet.so:
 	@rpath/libmxnet.so (compatibility version 0.0.0, current version 0.0.0)
@@ -155,7 +155,7 @@ libmxnet.so:
 ```
 
 **After:**
-```shell
+```bash
 otool -L libmxnet.so
 libmxnet.so:
 	@rpath/libmxnet.so (compatibility version 0.0.0, current version 0.0.0)
