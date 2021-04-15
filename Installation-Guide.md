@@ -17,7 +17,7 @@ See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-L
 Open a terminal in the unzipped release directory and move `libomp.dylib` and `libc++.1.dylib` into a library search directory.
 
 ```bash
-mv libomp.dylib libc++.1.dylib /usr/local/lib
+sudo mv libomp.dylib libc++.1.dylib /usr/local/lib
 ```
 
 Alternatively, you may modifiy your `DYLD_LIBRARY_PATH`.
