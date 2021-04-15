@@ -130,6 +130,41 @@ export MXNET_PATH=<path_to_mxnet>/incubator-mxnet/
 LIBRARY_PATH=$(brew --prefix llvm)/lib/ make -j $(sysctl -n hw.ncpu) CC=$(brew --prefix llvm)/bin/clang CXX=$(brew --prefix llvm)/bin/clang++ USE_OPENMP=1 USE_MKLDNN=1 USE_BLAS=apple USE_INTEL_PATH=/opt/intel/oneapi USE_CPP_PACKAGE=1 CPATH=$CPATH:/usr/local/opt/openblas/include MKL_ROOT=/opt/intel/oneapi/mkl/latest USE_OPENCV=0 BUILD_CPP_EXAMPLES=0 USE_CUDA=0 USE_CUDNN=0
 ```
 
+### Change library search path (optional)
+
+By default, the **libmxnet.so** file, will refere to `/usr/local/opt/llvm/lib/` which is not ideal when publishing a release.
+We can use `install_name_tool` to update the library search path.
+
+ ```shell
+install_name_tool -add_rpath @executable_path/. libmxnet.so
+install_name_tool -change /usr/local/opt/llvm/lib/libomp.dylib @rpath/libomp.dylib libmxnet.so
+install_name_tool -change /usr/local/opt/llvm/lib/libc++.1.dylib @rpath/libc++.1.dylib libmxnet.so
+install_name_tool -add_rpath @executable_path/. libc++abi.1.dylib
+```
+
+**Before:**
+```shell
+otool -L libmxnet.so 
+libmxnet.so:
+	@rpath/libmxnet.so (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1281.100.1)
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)
+	/usr/local/opt/llvm/lib/libomp.dylib (compatibility version 5.0.0, current version 5.0.0)
+	/usr/local/opt/llvm/lib/libc++.1.dylib (compatibility version 1.0.0, current version 1.0.0)
+```
+
+**After:**
+```shell
+otool -L libmxnet.so
+libmxnet.so:
+	@rpath/libmxnet.so (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1281.100.1)
+	/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate (compatibility version 1.0.0, current version 4.0.0)
+	@rpath/libomp.dylib (compatibility version 5.0.0, current version 5.0.0)
+	@rpath/libc++.1.dylib (compatibility version 1.0.0, current version 1.0.0)
+```
+
+
 
 ---
 Next part:
