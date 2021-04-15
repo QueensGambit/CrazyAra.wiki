@@ -132,7 +132,7 @@ LIBRARY_PATH=$(brew --prefix llvm)/lib/ make -j $(sysctl -n hw.ncpu) CC=$(brew -
 
 ### Change library search path (optional)
 
-By default, the **libmxnet.so** file, will refere to `/usr/local/opt/llvm/lib/` which is not ideal when publishing a release.
+By default, the **libmxnet.so** file, will refer to `/usr/local/opt/llvm/lib/` which is not ideal when publishing a release.
 
 We can use `install_name_tool` to update the library search path.
 
