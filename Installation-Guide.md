@@ -12,27 +12,6 @@ Therefore, it is recommended to first start the engine from the command-line (e.
 
 See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage) for detailed information.
 
-### Post-Installation Steps for Mac (C++ Version)
-
-Open a terminal in the unzipped release directory and move `libomp.dylib` and `libc++.1.dylib` into a library search directory.
-
-```bash
-sudo mv libomp.dylib libc++.1.dylib /usr/local/lib
-```
-
-Alternatively, you may modifiy your `DYLD_LIBRARY_PATH`.
-
-```bash
-# open the bashrc file
-open ~/.bashrc
-
-# add DYLD_LIBRARY_PATH, replace <crazyara-install-path> with your user installation directory of CrazyAra
-export DYLD_LIBRARY_PATH=$DYLD_LIBRARY_PATH:<crazyara-install-path>
-
-# apply updates of the bashrc file
-source ~/.bashrc
- ```
-
 ### Setup
 
 First download `CrazyAra_X.X.X.zip` file and extract it:
