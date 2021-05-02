@@ -1,4 +1,4 @@
-Engine settings Release 0.9.0
+Engine settings Release 0.9.1
 ---------------
 
 * General notice: All options with the prefix **Centi** are divided by 100 and express a floating number.
@@ -31,7 +31,8 @@ Engine settings Release 0.9.0
 | Model_Directory | Directory where the neural network is being searched. Note that the default path loads the neural network relative  to the current working directory. | string | model/crazyhouse |
 | Move_Overhead | Assumed move overhead in ms for every move. | spin | 20 |
 | MultiPV | Enables mulitiple principal variations during the search. The variations are ordered according to preference. | spin | 1 |
-| Nodes | Can be used to enforce a fixed number of nodes per move. A value of 0 disables this Option.  Note that multiple terminal simulations are not counted as additional nodes. | spin | 0 |
+| Nodes | Can be used to enforce a fixed number of nodes per move. A value of 0 disables this Option. Note that multiple terminal simulations are not counted as additional nodes. | spin | 0 |
+| Nodes_Limit | Defines a maximum number of nodes to remain in RAM limit. Compared to `Nodes` the given amount of nodes is not enforced to be reached. A value of 0 disables this Option. Note that multiple terminal simulations are not counted as additional nodes. | spin | 0 |
 | Precision | Precision used for neural network inference. Float16 should result in faster inference time on all GPUs while resulting  in almost no downside regarding the quality of inference result. Int8 results in faster inference time,  especially on some GPUs as well on CPU only back-ends but comes with a noticeable quality decline of the inference result. :warning: Changing to a new precision requires generating a new trt-file on the TensorRT-backend. | spin | float16 |
 | Reuse_Tree | Option to enable or disable reusing the search tree / search graph for future searches. | check | true |
 | Temperature_Moves | Number of moves where temperature scaling and random sampling on the move selection distribution after the search is performed. A value of 0 means that always the best move according to the search is chosen. | spin | 0 |
