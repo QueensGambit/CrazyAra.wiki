@@ -25,7 +25,8 @@ However, most of the proposals turned out to be not beneficial for chess neural 
     https://arxiv.org/pdf/1807.06521.pdf
 * ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Networks (ecaSE) - Wang et al.
      https://arxiv.org/abs/1910.03151
-    
+* Rethinking Bottleneck Structure for EfficientMobile Network Design, D. Zhou and Q. Hou et al., https://link.springer.com/chapter/10.1007/978-3-030-58580-8_40
+
 The changes which where incorporated in **RISEv3.3** where the following:
 * Replacing squeeze excitation modules by **efficient squeeze excitation modules** as proposed by Wang et al. (https://arxiv.org/abs/1910.03151)
 * Replacing sigmoid by hard-sigmoid as recommend in _Searching for MobileNetV3_ by Howard et al. (https://arxiv.org/abs/1905.02244)
