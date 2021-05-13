@@ -36,6 +36,7 @@ The changes which where incorporated in **RISEv3.3** where the following:
 The architecture resulted in an **~150 Elo** improvement when trained on the same data set, here Kingbase2019lite.
 The other only difference other difference was changing the value loss ratio from 0.01 to 0.1.
 ```python
+TimeControl "7+0.1"
 Score of ClassicAra 0.9.1 - Risev3.3 vs ClassicAra 0.9.1 - Risev2: 81 - 15 - 64 [0.706]
 Elo difference: 152.4 +/- 42.8, LOS: 100.0 %, DrawRatio: 40.0 %
 
