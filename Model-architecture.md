@@ -3,7 +3,7 @@ Model architecture
 ------------------
 ## RISEv3.3
 
-In ClassicAra 0.9.2 the **RISEv3.3** architecture was introduced which is an improvement over the **RISEv2** architecture (#104).
+In ClassicAra 0.9.2 the **RISEv3.3** architecture was introduced which is an improvement over the **RISEv2** architecture ([#104](https://github.com/QueensGambit/CrazyAra/pull/104)).
 
 The development process was influenced by the following papers.
 However, most of the proposals turned out to be not beneficial for chess neural networks or suboptimal when applied for GPU inference.
