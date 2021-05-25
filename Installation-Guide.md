@@ -2,6 +2,9 @@
 Installation Guide
 ------------------
 
+First download `CrazyAra_X.X.X.zip` file and extract it:
+* https://github.com/QueensGambit/CrazyAra/releases
+
 For more recent C++ versions, one needs to download and extract the release and model file. 
 Next you move the model file into the `model` directory if there is not a model file already.
 For releases >= 0.9.0 use the directory `model/<variant>` (e.g. `model/crazyhouse`, `model/chess`...) instead.
@@ -14,9 +17,6 @@ Therefore, it is recommended to first start the engine from the command-line (e.
 See [Command-Line-Usage](https://github.com/QueensGambit/CrazyAra/wiki/Command-Line-Usage) for detailed information.
 
 ### Setup
-
-First download `CrazyAra_X.X.X.zip` file and extract it:
-* https://github.com/QueensGambit/CrazyAra/releases
 
 CrazyAra's main component is a neural network which is used to find promising moves and to evaluate a given position. The neural network weights are stored in as a `model-*.params`-file which is downloadable in the release section.
 Put the `model-*.params`-file in the `CrazyAra_X.X.X/model/params/` directory.
