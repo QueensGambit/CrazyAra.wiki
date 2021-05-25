@@ -2,8 +2,10 @@
 Installation Guide
 ------------------
 
-For more recent C++ versions, one only needs to download and extract the release and model file. 
+For more recent C++ versions, one needs to download and extract the release and model file. 
 Next you move the model file into the `model` directory if there is not a model file already.
+For releases >= 0.9.0 use the directory `model/<variant>` (e.g. `model/crazyhouse`, `model/chess`...) instead.
+The `Model_Directory` can also be changed via an UCI-Option.
 
 The first engine startup may take several minutes (related issue [#54](https://github.com/QueensGambit/CrazyAra/issues/54)).
 This is because the TensorRT-backend will generate hardware specific neural inference files.
