@@ -1,7 +1,6 @@
 
 Installation Guide
 ------------------
- :warning: **Note:** This installation guide only concerns the _CrazyAra_ python version ([CrazyAra **<=0.5.1**](https://github.com/QueensGambit/CrazyAra/releases/tag/0.5.1)). 
 
 For more recent C++ versions, one only needs to download and extract the release and model file. 
 Next you move the model file into the `model` directory if there is not a model file already.
@@ -22,6 +21,9 @@ Put the `model-*.params`-file in the `CrazyAra_X.X.X/model/params/` directory.
 The `CrazyAra_X.X.X/model/symbol/` directory should contain a model `.json` file which has the same name prefix as `.params` and describes the network architecture.
 
 ### Python Installation
+
+:warning: **Note:** This installation guide only concerns the _CrazyAra_ python version ([CrazyAra **<=0.5.1**](https://github.com/QueensGambit/CrazyAra/releases/tag/0.5.1)). 
+
 The code is based on python. For running we recommend using a python 3 environment by either downloading it from:
 * https://www.python.org/
 
