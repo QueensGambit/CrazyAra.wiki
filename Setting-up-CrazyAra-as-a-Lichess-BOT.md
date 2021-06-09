@@ -45,4 +45,4 @@ In order to avoid that the engine flags in short time controls, it is recommende
 uci_options: {Move_Overhead: 500}
 ```
 ---
-Related issues [#40](https://github.com/QueensGambit/CrazyAra/issues/40).
+Related issues [#40](https://github.com/QueensGambit/CrazyAra/issues/40), [#135](https://github.com/QueensGambit/CrazyAra/issues/135).
