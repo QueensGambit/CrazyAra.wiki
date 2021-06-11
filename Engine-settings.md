@@ -1,4 +1,4 @@
-Engine settings Release 0.9.1
+Engine settings Release 0.9.4
 ---------------
 
 * General notice: All options with the prefix **Centi** are divided by 100 and express a floating number.
@@ -41,6 +41,7 @@ Engine settings Release 0.9.1
 | Simulations | Can be used to enforce a fixed number of simulations per move. A value of 0 disables this Option.  Note that multiple terminal simulations are not counted as simulations.  Can be used in combination with Nodes > 0.  Note that the number of nodes is always greater or equal to the number of nodes in the tree / graph. | spin | 0 |
 | SyzygyPath | Path where the Syzygy tablebases are located. There exists Syzygy tablebases for chess, chess960, atomic and antichess. | spin | `<empty>` |
 | Threads | Number of threads that are used to allocate the mini-batch for each inference device,  i.e. if multiple devices are used at once, the number of active threads is increased and is at least as much as the number of devices. If the CPU-Backend is used, you may want to set the environment variable OMP_NUM_THREADS (default 4)  to change the number of threads that are used for NN inference ([#35](https://github.com/QueensGambit/CrazyAra/issues/35)). | spin | 2 |
+| Timeout_MS | Can be used to define a given time-out in milli-seconds in which the engine has to reply with `readyok`. This can be used e.g. on Multi-GPU systems when loading the neural network on all GPUs may take longer than the expected time-out of the tournament software. If 0, this functionality is disabled. | spin | 0 |
 | UCI_Variant | Selected chess variant. Currently ClassicAra only support standard chess, while CrazyAra only support crazyhouse. | combo | crazyhouse / chess |
 | Use_Raw_Network | If active, the engine performs only one network evaluation and plays the legal move which has the highest value in the policy distribution. Note that the value evaluation is fully disregarded for move selection in this case. | check | false |
 
