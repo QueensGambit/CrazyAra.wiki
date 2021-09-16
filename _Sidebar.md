@@ -6,6 +6,7 @@
     * [1. Download dependencies](https://github.com/QueensGambit/CrazyAra/wiki/1.-Download-dependencies)
     * [2. Download / build neural network inference library](https://github.com/QueensGambit/CrazyAra/wiki/2.-Build-neural-network-inference-library)
         * [TensorRT back-end](https://github.com/QueensGambit/CrazyAra/wiki/TensorRT-back-end)
+        * [OpenVino back-end](https://github.com/QueensGambit/CrazyAra/wiki/OpenVino---Backend)
         * [MXNet back-end](https://github.com/QueensGambit/CrazyAra/wiki/MXNet-back-end)
         * [Torch back-end](https://github.com/QueensGambit/CrazyAra/wiki/Torch-back-end)
     * [3. Build _CrazyAra_ binary](https://github.com/QueensGambit/CrazyAra/wiki/3.-Build-CrazyAra-binary)
