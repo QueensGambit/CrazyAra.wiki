@@ -5,6 +5,12 @@ Install the OpenVino package
 
 **2.2. Setup the environment variables**
 
+For the openvino 2022 version:
+```
+OPEN_VINO_PATH=/opt/intel/openvino_2022/
+```
+
+For the openvino 2021 version (deprecated):
 ```
 OPEN_VINO_PATH=/opt/intel/openvino_2021/
 ngraph_DIR=/opt/intel/openvino_2021/deployment_tools/ngraph/cmake/
