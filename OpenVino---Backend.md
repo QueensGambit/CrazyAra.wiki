@@ -3,6 +3,8 @@
 Install the OpenVino package
 * https://docs.openvinotoolkit.org/
 
+__To install OpenVino on Windows you may need to use compability mode Windows 7 for the install executable.__
+
 **2.2. Setup the environment variables**
 
 For the OpenVino 2022 version:
