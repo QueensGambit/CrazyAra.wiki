@@ -9,6 +9,7 @@ and different neural network inference back-ends:
 * `BACKEND_TENSORRT`: Build with TensorRT back-end **(default)**
 * `BACKEND_MXNET`: Build with MXNet backend (Blas/IntelMKL/CUDA/TensorRT) support
 * `BACKEND_TORCH`: Build with Torch backend (CPU/GPU) support
+* `BACKEND_OPEN_VINO`: Build with OpenVino backend CPU support
 
 Only one of these mode can be active at a time with the exception that `BACKEND_MXNET` and `BACKEND_TENSORRT` can both be `ON` at a time.
 By default the native TensorRT back-end without MXNet is used.
