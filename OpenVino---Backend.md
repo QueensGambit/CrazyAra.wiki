@@ -9,7 +9,7 @@ _To install OpenVino on Windows you may need to use compability mode Windows 7 f
 
 For the OpenVino 2022 version:
 ```
-OPEN_VINO_PATH=/opt/intel/openvino_2022/
+OpenVINO_DIR=/opt/intel/openvino_2022/runtime/cmake
 ```
 
 For the OpenVino 2021 version (deprecated):
