@@ -1,6 +1,6 @@
 **2.1. Installation of drivers**
 
-Install the OpenVino package
+Install the OpenVino runtime package:
 * https://docs.openvinotoolkit.org/
 
 _To install OpenVino on Windows you may need to use compability mode Windows 7 for the installation executable._
