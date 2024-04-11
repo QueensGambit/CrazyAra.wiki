@@ -29,5 +29,5 @@
 * **Stockfish 10 - Crazyhouse Self Play**
   * [Dataset](https://github.com/QueensGambit/CrazyAra/wiki/Stockfish-10:-Crazyhouse-Self-Play)
   * [Strength Evaluation](https://github.com/QueensGambit/CrazyAra/wiki/CrazyAraFish---Strength-Evaluation)
- * **Paper Instructions**
-* [Checkmating One, by Using Many](https://github.com/QueensGambit/CrazyAra/wiki/Checkmating-One,-by-Using-Many)
+* **Paper Instructions**
+  * [Checkmating One, by Using Many](https://github.com/QueensGambit/CrazyAra/wiki/Checkmating-One,-by-Using-Many)
